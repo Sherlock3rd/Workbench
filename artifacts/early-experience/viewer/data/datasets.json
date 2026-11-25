@@ -11,6 +11,22 @@
     {
       "id": "dark-war",
       "label": "Dark War"
+    },
+    {
+      "id": "beboo",
+      "label": "Beboo"
+    },
+    {
+      "id": "aoo",
+      "label": "AOO"
+    },
+    {
+      "id": "narco-empire",
+      "label": "Narco Empire"
+    },
+    {
+      "id": "last-war",
+      "label": "Last War"
     }
   ]
 }

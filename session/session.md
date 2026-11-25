@@ -169,16 +169,94 @@
 | 2026-07-15 | 将体验回归终点统一到大地图入口 | `.cursor/skills/game-early-experience-breakdown/`、`artifacts/early-experience/viewer/index.html`、`mistakes/game-early-experience-slice-weighted-trend-flattening.md` | 三项拆解的宏观体验趋势统一统计到首次进入SLG大地图并包含入口时间片；入口后的实际曲线继续展示但趋势线停止，Dark War由全程阶段回归约+0.18恢复为入口前约+1.46 |
 | 2026-07-15 | 完成 AOO 与 Beboo 前期体验拆解 | `artifacts/early-experience/work/aoo/`、`artifacts/early-experience/work/beboo/`、`artifacts/early-experience/viewer/`、`session/requirements/game-early-experience-breakdown.md`、飞书 `2PmFgY` | AOO 与 Beboo 分别按793/1039个密集审阅点完成31/38片七维、双曲线和事件级LOOP分析并用独立数据库/截图目录接入统一查看器；Beboo按自身开放岛屿交互证据将22:17标为非传统SLG大地图入口，飞书页签已通过回读、合并与xlsx复核；AOO无可靠大地图证据且飞书同名页签冲突，未静默覆盖 |
 | 2026-07-16 | 复核 AOO/Beboo 截图、地图与 CG 边界 | `.cursor/skills/game-early-experience-breakdown/`、`artifacts/early-experience/work/aoo/`、`artifacts/early-experience/work/beboo/`、`artifacts/early-experience/viewer/`、`session/requirements/game-early-experience-breakdown.md` | AOO 将密集审阅结果补为47张关键证据图，确认28:58.5进入SLG世界大地图并设置趋势终点；Beboo将22:17由`slg_entry`纠正为普通`map_entry`，趋势恢复覆盖完整73:03录屏；按用户口径仅保留00:44.5开场CG结束点，不标记后续剧情演出结束；数据模型与查看器测试约束只有`slg_entry`可截断趋势 |
-| 2026-07-16 | 设计体验强度渐进期待与重复衰减 | `docs/superpowers/specs/2026-07-16-experience-repetition-decay-design.md`、`session/session.md` | 保留情绪曲线和原始即时评分；橙色体验实际强度改用“即时分+渐进期待-重复疲劳”的有效分，趋势基于有效分回归；重复衰减仅在严格晚于20分钟且同类LOOP超过5次时生效；先用寒霜、三冰、Dark War约束趋势偏移，再锁定参数盲算AOO/Beboo |
+| 2026-07-16 | 设计体验强度渐进期待与重复衰减 | `docs/superpowers/specs/2026-07-16-experience-repetition-decay-design.md`、`session/session.md` | 保留情绪曲线和原始即时评分；蓝色体验实际强度改用“即时分+渐进期待-重复疲劳”的有效分，趋势基于有效分回归；重复衰减仅在严格晚于20分钟且同类LOOP超过5次时生效；先用寒霜、三冰、Dark War约束趋势偏移，再锁定参数盲算AOO/Beboo |
+| 2026-07-16 | 完成体验重复衰减 AOO/Beboo 盲测 | `.cursor/tmp/experience-curve-context/`、`artifacts/early-experience/work/aoo/`、`artifacts/early-experience/work/beboo/`、`artifacts/early-experience/viewer/`、`.superpowers/sdd/task-5-report.md`、`session/requirements/game-early-experience-breakdown.md`、`session/session.md` | 锁定参数哈希前后一致且未重新校准；AOO 新 delta 为 -0.389849；Beboo 后段经两段独立视觉复核，30–37片基础分与依据改为可见事实，34片撤销假 break，35片工作台制造与派遣采矿改为真实 partial break，Beboo 新 delta 为 -0.348766；两款方向均为持平。参数、AOO、三款基准和全部情绪数组不变；仅重建本地统一 viewer，未运行 git、未 push、未发布 Pages或复制到 early_stage clone |
+| 2026-07-16 | 完成 Experience Repetition Decay 最终审查修复 | `.cursor/skills/game-early-experience-breakdown/`、`artifacts/early-experience/work/`、`artifacts/early-experience/viewer/`、`.superpowers/sdd/final-fix-report.md`、`session/requirements/game-early-experience-breakdown.md`、`session/session.md` | 校准损失补齐标准化保守先验正则并锁定 `0.6/0.2/1.2/2`；空 LOOP family、派生值小容差、Viewer 真实回归终点和 repetition variation/reason Tooltip 均完成 TDD。五款最终 delta 为 `+1.246018/+1.395036/+1.503866/-0.360943/-0.710430`；Beboo 30–37 基础分与全部 emotion 保持不变，本地 viewer 已重建，Pages 未发布，未运行 git。 |
+| 2026-07-17 | 完成 Last War 拆解、飞书页签与 Pages 发布 | `.cursor/skills/game-early-experience-breakdown/`、`artifacts/early-experience/work/last-war/`、`artifacts/early-experience/viewer/`、`session/requirements/game-early-experience-breakdown.md`、`session/session.md`、飞书 `48JcpG` | 43:40.1 录屏完成33片、99张证据图与32个事件级小LOOP；排除首尾 iOS 控制中心录制干扰，19:59.25 以战区编号、关系图例和多类世界节点确认为唯一SLG大地图入口；飞书写回修正100px高文本行的导出换算并通过内容/合并/xlsx复核；统一 Viewer 提交 `3781d31` 后经 GitHub Pages 部署及线上数据、入口标记、证据图验证 |
+| 2026-07-21 | 补同步 AOO 飞书拆解页签 | `artifacts/early-experience/work/aoo/analysis.json`、`session/requirements/game-early-experience-breakdown.md`、`session/session.md`、飞书 `1JDmda` | 复核旧 `AOO拆解` sheet `ScS470` 的 `A1:T200` 全表200行均为空且无合并，清理空占位页签后用同一份已校验事实源重新创建31时间片正式页签；内容回读、动态合并及 xlsx 标题、颜色、字号、列宽、行高与长文本检查全部通过 |
+| 2026-07-21 | 补同步 Narco Empire 飞书拆解页签 | `artifacts/early-experience/work/narco-empire/analysis.json`、`session/requirements/game-early-experience-breakdown.md`、`session/session.md`、飞书 `242cVi` | 用本地已校验的60:00.1录屏事实源创建37时间片正式页签，保持53:19.5正式SLG世界入口与统一Viewer一致；内容回读、动态合并及xlsx标题、颜色、字号、列宽、行高和长文本检查全部通过 |
 
 ## 提交总账
-- 当前仓库未启用 git，总账先记录在本文件中。
+- 体验曲线校准与盲测总账持续记录在本文件中。
 - 若后续接入 git，需将提交记录与本节保持一致，确保文档账本与代码状态可对齐。
 
 ## 下一步
+0. 已将用户提供的 Dobe 语言包 Devkey 规范附件原文保存至 `docs/devkey_spec.md`（来源版本 revision `1229`，与附件 SHA-256 校验一致）；作为后续键值生成 / 校验 Skill 的本地规范资料。
+0. 已接入公司 GitLab Skill 仓库远端：`company` → `https://clientgit.legoutech.cn/sysgroup/sys_workspace.git`。后续下载 Skill 需先核对目标路径、分支与覆盖范围；每次上传 Skill 前必须由用户明确选择上传到个人 GitHub（`origin`）或公司 GitLab（`company`）。当前环境未登录公司 GitLab，因此尚未拉取或推送公司内容。
+0. 已新增“武侯遗志”策划参考速览：`artifacts/game-reference-wuhou-yizhi/index.html`，并在个人 Codex Skills 目录初始化 `game-reference-briefing`；采用官方宣传图和“原创机制示意图（非官方）”解释双阶逐鹿流程。2026-08-04 补全赛季成长线：前 6 日双轮三选一 / 6 槽逐日开放、第 7 日起单轮经营、珍宝点与奇珍宝箱、开服第 6 日首批星命图以及中后期按霸业展开的队伍重构；补充九伐中原进入与迁城时间线、公开资料未覆盖的地图连通 / 支援 / 天水物理入口边界，以及阶段一四盟合围与阶段二非正式 4v2 的规则化推演；将通用游戏截图替换为官方「武侯遗志」专题页赛季沙盘结构图，明确其能说明战区关系但不能证明逐格连通与即时直援；所有规则信息链接到页面末尾参考区。
 1. 补充历史样例表与 key 规则文档，替换默认模板流程。
 2. 用高清局部图或拆分图再次测试，验证弹窗正文与中文文案识别质量。
 3. 若要继续飞书目录自动化，补齐 `drive:drive` 或 `space:folder:create` 权限后重新授权。
 4. 用真实飞书策划案链接验证 `planning-analytics-tracking` 的读取、埋点生成与文档写回。
 5. 用真实飞书策划案链接继续验证 `planning-audio-requirements` 的音乐判定边界、音效判定边界、复合功能拆分、配音需求抽取和样式参考说明。
 6. 用真实 ROK 策划案验证 `planning-announcement-requirements` 的术语库读取、公告规模判断、代表截图选择和公告内容表写入流程。
+
+## 2026-10-15｜WOS 经济、社交与商业化生态拆解
+- 已读取 Workbencch 当前 bootstrap、项目规则与相关 mistakes，记录本次规则同步。主分析规范按用户更正采用 Dobe `core-design-thinking-spec.md` v1.7，不以 CP 文档结构规范为主。
+- 交付 `artifacts/wos-ecosystem-analysis/index.html`：20 章、27 个公开来源、72 行设计变量、4 张内嵌官方图，支持搜索、章节导航、变量展开与收入机制推演。
+- 覆盖用户要求的前期、买量承接、经济、联盟内外社交、地图、周期、生态位、普通玩家收入与超 R 释放。事实／推断／待验分开，未虚构实机、后台数值或当前全服健康程度。
+- 静态锚点／编码与桌面、手机、横屏浏览器检查通过；收入模拟、搜索与展开交互通过，无浏览器 warning/error。打印按钮未执行 PDF 导出。
+- 来源可达性与失败原因保留于 validation.json；23 项直接 HTTP 200、2 项证书问题、2 项403；未绕过安全校验。详见 `session/requirements/wos-ecosystem-analysis.md`。
+- 未提交、推送或发布。用户既有未提交文件保留。
+
+## 2026-10-15｜WOS 四主轴重构
+- 根据用户对黑话、缺图、重复套表和分类的反馈，按其明确指定的经济、社交、渐进、商业化重新组织全文；主规范继续为 Dobe core-design-thinking-spec.md，作为推理检查而非逐段模板。
+- 更新 artifacts/wos-ecosystem-analysis/index.html，旧版归档 archive/index-v1.html，当前生成器 build_report_v2.py。加入 10 幅具体机制图与资源分配交互；变量收敛为 5 项，保留 27 个来源与事实边界。
+- 已完成编辑复核和桌面／手机／横屏验收，搜索与模拟通过，无控制台错误；未执行实机、PDF 导出、推送或公共部署。需求记录与 mistakes/game-analysis-framework-overload.md 已更新。
+
+## 2026-11-05｜Dobe 章节体数据打点需求
+- 读取飞书「详细方案」及 9 张内嵌图，对照任务配置 ID，生成 docs/Dobe-章节体_数据打点需求.xlsx。已回读工作簿并复查总览、字段明细、待确认项的渲染；飞书仅只读。
+
+## 2026-11-06｜安装 LG AI 插件市场
+- 已从公司 GitLab 添加 Codex 用户级市场 lg-ai-plugins（LG AI 插件）。通过市场列表及插件列表回读确认，共 20 个可选插件，本次仅添加市场。
+
+## 2026-11-06｜章节体数据打点写回飞书
+- 在原工作簿新增「数据打点」页签（x8oym2），回读并与审阅稿逐格对照 A1:E68，导出核对 48 处合并、标题配色和行列尺寸。
+
+## 2026-11-06｜章节体数据打点模板纠正
+- 以 2026-05-20 修正的联盟「数据打点」lpViU 为同类样表，回读实际样式；已原位修正章节体 x8oym2，并同步本地 Excel。核对 84 行、15 处合并、六列列宽、逐行配色/字型/对齐和行高。
+- 旧版仅对照自制 Excel，未对照既有样表。专用模板优先；通用特别流程负责写入与导出验收。
+
+## 2026-11-06｜将打点样表核对写入现有 Skill
+- 在必读前置、飞书页签写回和导出复查中明确模板来源、六列布局和按行类型比对的要求，沿用既有格式。已回读规则并检查变更；未向远端推送。
+- 按用户后续要求安装市场内全部 20 个插件，逐项回读均为 installed, enabled。另在 cousin 项目目录核对用户级 LeClick AIGC 生图插件已启用，本次未发起生图任务。
+
+## 2026-11-06｜打点样表格式自动核验
+- 在 planning-analytics-tracking 增加只读六列事件样表校验脚本并接入写回验收。实测联盟原样表对章节体旧导出返回 1，对修正版导出返回 0；内容和实际文字显示仍需独立复查。
+
+## 2026-11-06｜章节体打点按三个功能块重排
+- 按用户确认的预览，仅在章节体原页签 x8oym2 实施：第 22、40、50 行分别为客户端展示与点击、任务与章节奖励状态、实际到账；块内采用白底加粗步骤标签，保留六列字段明细及既有日志来源。已回读并重新导出，验证字段和原页签其余内容、三处主黄、合并、行高及三个功能块的渲染。已同步本地 Excel。
+
+## 2026-11-06｜精简章节体打点备注
+- 根据截图重写首章引导、界面展示、点击与任务状态字段说明，删除独立奖励流水和对账指标，保留任务领奖、章节领奖、转章及结算信号待确认项。线上与导出件逐格核对 58 行、两个功能分组和调整行高，已同步本地 Excel。
+
+## 2026-11-06｜城内随机事件数据打点
+- 原工作簿 FkbdsLApWhdcyatvxWfczWzanPf 新增「数据打点」rJLQFz；据详细方案、6 张内嵌图与事件汇总中的功能列，覆盖一日版本直接领奖和对话选择。按点位出现与玩家处理分组，等待、选择、完成以同次实例串联。线上回读及导出复查 49 行、37 处合并和两个功能块的渲染，本地副本位于 docs/Dobe-城内随机事件_数据打点需求.xlsx。
+
+## 2026-11-06｜城内随机事件打点关联实时 GDData
+- 只读核对 CityEvent_Interaction、EventOption、两个触发表与 GDConst_Int，在 rJLQFz 修正事件编号、按钮和结果行的区分、刷新参数，新增八行配置对照。已从飞书回读与导出复查并同步本地 Excel。打点 Skill 增加 Dobe 配置字段的只读核对规则。
+
+## 2026-11-06｜章节体打点需求取数口径复审
+- 对照实时 GDData 的章节、任务、任务包和条件字段，并核对本地协议与前置显示规格。按实际下发任务定义统计范围，区分界面开放、任务状态和章节结算；表名与字段名写在对应指标旁。原飞书 x8oym2 修改 33 个单元格，回读并导出核验，保持两块分组并更新本地 Excel。首章引导日志映射与整章可领奖起点仍需联调。
+
+## 2026-11-06｜随机事件打点需求精简
+- 原页签 rJLQFz 从 64 行精简到 35 行；删除逐 ID 的配置清单和重复步骤、公式说明。按回访、气泡参与、选择和完成复审，保留事件/实例/步骤共用字段及每块必需的点位或选项字段，在使用处标注 GDData 来源。已在线回读、导出核对两块排版并同步本地工作簿。
+
+- 2026-11-06 云表《DOBE-打工仔》新增「数据打点」bA9bXh，核对收服、四种派遣和属性查看的界面、协议及 GDData 取数。在线复核 44 行、31 个合并范围及行列尺寸。整簿 XLSX 导出失败，单页 CSV 导出成功，依此生成并校验本地 Excel。
+- 2026-11-06 章节体「数据打点」客户端段 G23:H33 已嵌入详细方案的五张界面参考图。校验云端单元格、导出图片锚点并同步单页 Excel。
+
+- 2026-11-10 更新项目打点 Skill，校验分享包哈希、入口及脚本帮助。按新版重新生成章节体原数据打点页 x8oym2，在线回读与导出复查通过，53 行、3 个功能块、7 处原案配图，已同步本地 Excel。
+
+- 2026-11-12 为帮派树 XDBMs2LLnhcjB1tTWZ5c570fnbd 创建数据打点页 CtZPMo，52 行、晋升与收服两组、9处原案配图。只读核对 GDData 与协议，记录声望差值口径、缺失交互引用与日志关联键待确认。已在线回读、导出校验并同步本地 Excel。按用户更正恢复项目橙黄色配色，已同步 Skill 入口与 format.md。
+
+- 2026-11-12 按用户提供的帮派树正式假图裁切 10 张界面图，替换原数据打点页 CtZPMo 配图；补充经验来源弹窗及逐行前往取数，修正档案条件展示与已收服状态说明。保留橙黄色配色及晋升、收服两组结构；来源目标和配置表尚待接入确认。线上回读核验 56 行、合并与尺寸，导出逐格、图片哈希和主题色校验通过；完成四段渲染检查，调整第 21 行以完整显示文字，同步本地 Excel 并核对哈希。裁图与验证材料：C:/Users/liuweichen/AppData/Local/Temp/clubtree_formal_1112。
+
+## 2026-11-25｜保存飞书缺陷流程与准备批量 Git 同步
+- 完整读取当前 bootstrap spec、rules/rules.md，并检索 mistakes；现有规则体系无需覆盖，已完成本次规范同步核对。
+- 将用户提供的 lark-project-skill.zip 原样保存至 .cursor/skills/lark-project/，包含 GUIDE.md、README.md、SKILL.md；逐文件 SHA-256 与 ZIP 内原始字节比对通过。
+- 附件中的流程作为保存的资料，不视为本次创建飞书缺陷的指令；本次未执行建单或登录操作。
+- 批量同步范围为当前仓库未被 .gitignore 排除的已有修改和新增文件，保留既有设计内容；准备清单位于 session/requirements/git-sync-2026-11-25-files.txt。
+- 初步清点约 6725 个文件、1043.75 MiB（含生成素材与发布副本）；未强制加入已忽略的 Office 文件、凭据、缓存或工作树。
+- 依项目规则“任何向远端上传 Skill 的动作……均须在执行前向用户明确确认目标：个人或公司”，等待目标选择后提交、推送并核验远端。当前尚未上传。
+
+- 用户已明确确认本次上传到个人 GitHub（origin）；已 fetch 核对 main 仅领先远端 2 个既有提交、无远端新增提交。本次文本凭据特征扫描未发现匹配，无单文件达到 100 MiB；按现有 .gitignore 批量归档，随后推送 origin/main 并核对提交哈希。

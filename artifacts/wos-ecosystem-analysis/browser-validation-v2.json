@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-15",
+  "version": "four-axis-rewrite",
+  "browser": "Codex in-app browser",
+  "preview": "http://127.0.0.1:8767/",
+  "coreAxes": ["economy", "social", "progression", "monetization"],
+  "totalParts": 8,
+  "diagramFigures": 10,
+  "officialImagesLoaded": 3,
+  "oldRepeatedConceptOrVariableBlocks": 0,
+  "designVariablesMentionCount": 1,
+  "viewports": [
+    {"requestedWidth":1280,"requestedHeight":720,"clientWidth":1265,"scrollWidth":1265},
+    {"requestedWidth":390,"requestedHeight":844,"clientWidth":375,"scrollWidth":375},
+    {"requestedWidth":844,"requestedHeight":390,"clientWidth":829,"scrollWidth":829}
+  ],
+  "search": {"query":"治疗与补回损失花掉","visibleSections":["economy"],"navigationClearsQuery":true},
+  "simulator": {"initialGrowth":120,"initialRemainder":40,"highLossGrowth":-90,"highLossRemainder":-170,"resetPassed":true,"barUpdated":true},
+  "consoleWarningsAndErrors": [],
+  "viewportOverrideReset": true,
+  "printExportTested": false,
+  "liveGameplayTested": false,
+  "notes": "File URL control is disallowed by the browser; visual QA used the existing loopback-only development preview. Mobile tables and map use local horizontal scroll, not page-level overflow."
+}

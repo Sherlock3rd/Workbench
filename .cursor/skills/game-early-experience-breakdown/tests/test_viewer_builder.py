@@ -320,6 +320,38 @@ class ViewerBuilderTests(unittest.TestCase):
             self.assertEqual("old", marker.read_text(encoding="utf-8"))
             self.assertEqual(["old.txt"], [path.name for path in output.iterdir()])
 
+    def test_commit_retries_transient_windows_directory_replace_denial(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            analysis, _ = self.make_input(root)
+            output = root / "viewer"
+            output.mkdir()
+            (output / "old.txt").write_text("old", encoding="utf-8")
+            real_replace = build_viewer.os.replace
+            denied_once = False
+
+            def transient_replace(source, destination):
+                nonlocal denied_once
+                source_path = Path(source)
+                destination_path = Path(destination)
+                if (
+                    not denied_once
+                    and source_path.name.startswith(".viewer-build-")
+                    and destination_path == output
+                ):
+                    denied_once = True
+                    raise PermissionError("transient Windows directory lock")
+                return real_replace(source, destination)
+
+            with mock.patch(
+                "build_viewer.os.replace", side_effect=transient_replace
+            ):
+                build_viewer.build_package(analysis, output)
+
+            self.assertTrue(denied_once)
+            self.assertTrue((output / "index.html").is_file())
+            self.assertFalse((output / "old.txt").exists())
+
     def test_backup_cleanup_failure_is_nonfatal_after_new_package_is_committed(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -418,13 +450,11 @@ class ViewerBuilderTests(unittest.TestCase):
         combined = html + script
         for hook in (
             'id="timeline"',
-            'id="filters"',
             'id="detail-panel"',
             'id="overview-track"',
             'id="previous-slice"',
             'id="next-slice"',
             'id="dimension-tabs"',
-            'id="highlight-filter"',
             'id="lightbox"',
             'id="emotion-curve-section"',
             'id="emotion-curve-svg"',
@@ -455,15 +485,28 @@ class ViewerBuilderTests(unittest.TestCase):
             self.assertNotIn(obsolete, combined)
         self.assertIn("narrative", combined)
 
-    def test_shared_viewer_has_header_dataset_switch_and_no_keyword_filter(self):
+    def test_shared_viewer_omits_top_filter_bar(self):
         html = (ROOT / "assets" / "viewer.html").read_text(encoding="utf-8")
         script = (ROOT / "assets" / "viewer.js").read_text(encoding="utf-8")
-        combined = html + script
+        css = (ROOT / "assets" / "viewer.css").read_text(encoding="utf-8")
+        combined = html + script + css
         self.assertIn('id="dataset-switch"', html)
         self.assertIn("拆解项目", html)
         self.assertIn("data/datasets.json", script)
-        self.assertNotIn('id="keyword-filter"', combined)
-        self.assertNotIn("sliceSearchText", script)
+        for removed in (
+            'id="filters"',
+            'id="stage-filter"',
+            'id="highlight-filter"',
+            'id="reset-filters"',
+            "applyFilters",
+            "matchesSlice",
+            "replaceSelectOptions",
+            ".filters",
+        ):
+            self.assertNotIn(removed, combined)
+        self.assertIn('id="stage-summary"', html)
+        self.assertIn('id="emotion-curve-legend"', html)
+        self.assertIn('id="global-loop-legend"', html)
         self.assertIn("flow", combined)
         self.assertNotIn("综合情绪值", combined)
         self.assertNotIn("维度分 × 维度权重", combined)
@@ -572,9 +615,16 @@ class ViewerJavascriptBehaviorTests(unittest.TestCase):
 
     def test_dual_curves_use_linear_regression_over_real_time(self):
         data = valid_analysis(125)
-        for point, emotion, experience in zip(
+        for index, (point, emotion, experience) in enumerate(zip(
             data["global_curves"]["points"], (5, 2, 0), (1, 3, 5)
-        ):
+        )):
+            timeline_slice = data["slices"][index]
+            timeline_slice["stage_range"] = {
+                "stage_id": f"stage-{index}",
+                "name": f"阶段{index}",
+                "start": timeline_slice["start"],
+                "end": timeline_slice["end"],
+            }
             point["emotion"].update({
                 "intensity": emotion,
                 "valence": "negative" if emotion else "neutral",
@@ -582,6 +632,7 @@ class ViewerJavascriptBehaviorTests(unittest.TestCase):
                 "reason": "情绪冲击" if emotion else "",
             })
             point["experience"]["score"] = experience
+            point["experience"]["effective_score"] = experience
         encoded = json.dumps(data, ensure_ascii=False)
         result = self.run_node(
             "({"
@@ -619,6 +670,201 @@ class ViewerJavascriptBehaviorTests(unittest.TestCase):
             result["model"]["points"][0]["x"],
             result["model"]["points"][1]["x"],
         )
+
+    def test_experience_trend_uses_equal_weight_stage_averages(self):
+        slices = [
+            {"stage_range": {"stage_id": "a", "start": 0, "end": 180}},
+            {"stage_range": {"stage_id": "a", "start": 0, "end": 180}},
+            {"stage_range": {"stage_id": "a", "start": 0, "end": 180}},
+            {"stage_range": {"stage_id": "b", "start": 180, "end": 240}},
+            {"stage_range": {"stage_id": "c", "start": 240, "end": 360}},
+            {"stage_range": {"stage_id": "c", "start": 240, "end": 360}},
+        ]
+        points = [
+            {"experience": {"score": score, "effective_score": score}}
+            for score in (2, 2, 2, 4, 4, 2)
+        ]
+        result = self.run_node(
+            "viewer.stageAverageExperienceObservations("
+            f"{json.dumps(slices)},{json.dumps(points)})"
+        )
+        self.assertEqual(
+            [
+                {"time": 90, "score": 2, "stageId": "a", "count": 3},
+                {"time": 210, "score": 4, "stageId": "b", "count": 1},
+                {"time": 300, "score": 3, "stageId": "c", "count": 2},
+            ],
+            result,
+        )
+
+    def test_experience_line_and_trend_use_effective_score(self):
+        data = valid_analysis(180)
+        for index, point in enumerate(data["global_curves"]["points"]):
+            point["experience"]["score"] = 4
+            point["experience"]["effective_score"] = index + 1
+            timeline_slice = data["slices"][index]
+            timeline_slice["stage_range"] = {
+                "stage_id": f"stage-{index}",
+                "name": f"阶段{index}",
+                "start": timeline_slice["start"],
+                "end": timeline_slice["end"],
+            }
+        model = self.run_node(
+            f"viewer.globalCurvesViewModel({json.dumps(data, ensure_ascii=False)})"
+        )
+        self.assertEqual(
+            [1, 2, 3],
+            [point["experienceScore"] for point in model["points"]],
+        )
+        self.assertEqual("rising", model["trendSummary"]["direction"])
+
+    def test_curve_model_passes_through_experience_adjustment_fields(self):
+        data = valid_analysis(60)
+        experience = data["global_curves"]["points"][0]["experience"]
+        experience["score"] = 1.4
+        experience["progression_pull"] = {
+            "score": 4,
+            "reason": "下一层成长目标清晰可见",
+        }
+        experience["adjustments"] = {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.9,
+            "effective_repeat_count": 8,
+        }
+        experience["effective_score"] = 1.1
+        experience["repetition_context"] = {
+            "loop_family_id": "building_growth",
+            "variation": "partial_break",
+            "reason": "首次实际执行新的生产行为",
+        }
+
+        point = self.run_node(
+            f"viewer.globalCurvesViewModel({json.dumps(data, ensure_ascii=False)})"
+        )["points"][0]
+
+        self.assertEqual(
+            {
+                "experienceBaseScore": 1.4,
+                "progressionPull": {
+                    "score": 4,
+                    "reason": "下一层成长目标清晰可见",
+                },
+                "progressionBonus": 0.6,
+                "repetitionPenalty": 0.9,
+                "effectiveRepeatCount": 8,
+                "experienceScore": 1.1,
+                "repetitionContext": {
+                    "loop_family_id": "building_growth",
+                    "variation": "partial_break",
+                    "reason": "首次实际执行新的生产行为",
+                },
+            },
+            {
+                key: point.get(key)
+                for key in (
+                    "experienceBaseScore",
+                    "progressionPull",
+                    "progressionBonus",
+                    "repetitionPenalty",
+                    "effectiveRepeatCount",
+                    "experienceScore",
+                    "repetitionContext",
+                )
+            },
+        )
+
+    def test_experience_trend_ends_at_slg_entry_milestone(self):
+        data = valid_analysis(300)
+        scores = (1, 2, 5, 0, 0)
+        for index, (timeline_slice, point, score) in enumerate(zip(
+            data["slices"], data["global_curves"]["points"], scores
+        )):
+            timeline_slice["stage_range"] = {
+                "stage_id": f"stage-{index}",
+                "name": f"阶段{index}",
+                "start": timeline_slice["start"],
+                "end": timeline_slice["end"],
+            }
+            point["experience"]["score"] = score
+            point["experience"]["effective_score"] = score
+        data["timeline_milestones"] = [{
+            "id": "slg-entry",
+            "type": "slg_entry",
+            "label": "进入SLG大地图",
+            "timestamp": 150,
+            "slice_index": 2,
+            "note": "正式进入大地图",
+        }]
+        model = self.run_node(
+            f"viewer.globalCurvesViewModel({json.dumps(data, ensure_ascii=False)})"
+        )
+        self.assertEqual(150, model["trendEndTime"])
+        self.assertEqual(2, model["trendEndSliceIndex"])
+        self.assertEqual("大地图入口", model["trendSummary"]["endLabel"])
+        self.assertEqual(3, model["trendSummary"]["sampleCount"])
+        self.assertEqual("rising", model["trendSummary"]["direction"])
+        self.assertIsNotNone(model["points"][2]["experienceTrend"])
+        self.assertIsNone(model["points"][3]["experienceTrend"])
+        self.assertAlmostEqual(
+            model["padding"]["left"]
+            + model["trendEndTime"] / model["duration"] * model["plotWidth"],
+            model["trendPoints"][-1]["x"],
+        )
+
+    def test_cg_end_milestone_does_not_truncate_experience_trend(self):
+        data = valid_analysis(300)
+        data["timeline_milestones"] = [{
+            "id": "opening-cg-end",
+            "type": "cg_end",
+            "label": "开场CG结束",
+            "timestamp": 42.5,
+            "slice_index": 0,
+            "note": "恢复可操作界面",
+        }]
+
+        model = self.run_node(
+            f"viewer.globalCurvesViewModel({json.dumps(data, ensure_ascii=False)})"
+        )
+
+        self.assertEqual(300, model["trendEndTime"])
+        self.assertEqual(4, model["trendEndSliceIndex"])
+        self.assertEqual("录屏结束", model["trendSummary"]["endLabel"])
+        self.assertIsNotNone(model["points"][-1]["experienceTrend"])
+
+    def test_non_slg_map_entry_does_not_truncate_experience_trend(self):
+        data = valid_analysis(300)
+        data["timeline_milestones"] = [{
+            "id": "open-area-entry",
+            "type": "map_entry",
+            "label": "进入开放探索大地图",
+            "timestamp": 150,
+            "slice_index": 2,
+            "note": "地图开放但未进入SLG玩法",
+        }]
+
+        model = self.run_node(
+            f"viewer.globalCurvesViewModel({json.dumps(data, ensure_ascii=False)})"
+        )
+
+        self.assertEqual(300, model["trendEndTime"])
+        self.assertEqual(4, model["trendEndSliceIndex"])
+        self.assertEqual("录屏结束", model["trendSummary"]["endLabel"])
+
+    def test_trend_summary_render_uses_actual_endpoint_kind(self):
+        recorded_end = self.run_node(
+            "viewer.experienceTrendSummaryMarkup({"
+            "openingPrediction:1.2,endingPrediction:2.3,delta:1.1,"
+            "direction:'rising',endTime:4383,endLabel:'录屏结束'})"
+        )
+        slg_end = self.run_node(
+            "viewer.experienceTrendSummaryMarkup({"
+            "openingPrediction:1.2,endingPrediction:2.3,delta:1.1,"
+            "direction:'rising',endTime:1738.5,endLabel:'大地图入口'})"
+        )
+
+        self.assertIn("录屏结束 73:03", recorded_end)
+        self.assertNotIn("大地图入口", recorded_end)
+        self.assertIn("大地图入口 28:58", slg_end)
 
     def test_curve_chart_uses_responsive_container_dimensions(self):
         data = valid_analysis(125)
@@ -1100,6 +1346,7 @@ class ViewerJavascriptBehaviorTests(unittest.TestCase):
             "reason": "核心关系断裂",
         })
         point["experience"]["score"] = 5
+        point["experience"]["effective_score"] = 5
         data["slices"][0]["narrative_climax"]["judgement"] = "climax"
         model = self.run_node(
             f"viewer.globalCurvesViewModel({json.dumps(data, ensure_ascii=False)})"
@@ -1175,7 +1422,11 @@ class ViewerJavascriptBehaviorTests(unittest.TestCase):
             "narrativeScore:5,supportingScore:2,"
             "emotionDrivers:['narrative','environment_pressure','urgency'],"
             "valence:'<svg onload=bad()>',emotionEvent:'角色死亡',emotionReason:'关系断裂',"
-            "experienceScore:2,experienceTrend:2.5,experienceBasis:{"
+            "experienceScore:2,experienceBaseScore:3,experienceTrend:2.5,"
+            "progressionPull:{score:2,reason:'普通成长反馈'},progressionBonus:0.4,"
+            "repetitionPenalty:1.4,effectiveRepeatCount:8,"
+            "repetitionContext:{variation:'partial_break',reason:'新行为 <b>改变</b>'},"
+            "experienceBasis:{"
             "gameplay_concentration:'操作较少',feedback_density:'任务反馈',"
             "goal_challenge:'目标明确',interruption:'<img src=x onerror=bad()>'},"
             "experienceSummary:'玩法被剧情打断'})"
@@ -1190,7 +1441,13 @@ class ViewerJavascriptBehaviorTests(unittest.TestCase):
         self.assertIn("剧情", html)
         self.assertIn("环境压力", html)
         self.assertIn("紧迫目标", html)
-        self.assertIn("体验强度 2.0", html)
+        self.assertIn("有效体验 2.0", html)
+        self.assertIn("原始即时分", html)
+        self.assertIn("渐进奖励 +0.4", html)
+        self.assertIn("重复惩罚 -1.4", html)
+        self.assertIn("有效重复 8 次", html)
+        self.assertIn("partial_break", html)
+        self.assertIn("新行为 &lt;b&gt;改变&lt;/b&gt;", html)
         self.assertIn("玩法浓度", html)
         guide = self.run_node("viewer.globalCurvesGuideMarkup()")
         self.assertIn("剧情为主体", guide)
@@ -1270,7 +1527,7 @@ class ViewerJavascriptBehaviorTests(unittest.TestCase):
             stages[0]["goals"],
         )
 
-    def test_stage_highlight_filter_detail_tabs_and_lightbox_pure_behaviors(self):
+    def test_detail_tabs_and_lightbox_pure_behaviors(self):
         slice_data = {
                 "start": 60,
                 "end": 120,
@@ -1297,15 +1554,11 @@ class ViewerJavascriptBehaviorTests(unittest.TestCase):
         encoded = json.dumps(slice_data, ensure_ascii=False)
         result = self.run_node(
             "({"
-            f"match:viewer.matchesSlice({encoded},{{stage:'教学',highlight:'climax'}}),"
-            f"miss:viewer.matchesSlice({encoded},{{stage:'探索',highlight:''}}),"
             f"detail:viewer.detailViewModel({encoded},'剧情轴'),"
             f"tabs:viewer.dimensionTabs({encoded},'剧情轴'),"
             f"lightbox:viewer.lightboxViewModel({encoded}.main_frame)"
             "})"
         )
-        self.assertTrue(result["match"])
-        self.assertFalse(result["miss"])
         self.assertEqual(2, len(result["detail"]["screenshots"]))
         self.assertEqual(["奖励是否固定"], result["detail"]["questions"])
         self.assertEqual("冲突升级", result["detail"]["description"])
@@ -1359,6 +1612,40 @@ class ViewerJavascriptBehaviorTests(unittest.TestCase):
         self.assertNotIn("待确认项", html)
         self.assertIn("置信度", html)
         self.assertIn("dimension-tab", html)
+
+    def test_timeline_marks_precise_slg_entry_with_label_and_timestamp(self):
+        milestone = {
+            "id": "slg-entry",
+            "type": "slg_entry",
+            "label": "进入SLG大地图",
+            "timestamp": 2820,
+            "slice_index": 33,
+            "note": "跟随雷达热气球进入大地图。",
+        }
+        html = self.run_node(
+            f"viewer.timelineMilestoneMarkup([{json.dumps(milestone, ensure_ascii=False)}],3600)"
+        )
+        self.assertIn("timeline-milestone", html)
+        self.assertIn("slg-entry", html)
+        self.assertIn("进入SLG大地图", html)
+        self.assertIn("47:00", html)
+        self.assertIn("78.333", html)
+
+    def test_timeline_marks_cg_end_without_treating_it_as_slg_entry(self):
+        milestone = {
+            "id": "opening-cg-end",
+            "type": "cg_end",
+            "label": "开场CG结束",
+            "timestamp": 42.5,
+            "slice_index": 0,
+            "note": "恢复可操作界面。",
+        }
+        html = self.run_node(
+            f"viewer.timelineMilestoneMarkup([{json.dumps(milestone, ensure_ascii=False)}],300)"
+        )
+        self.assertIn("timeline-milestone cg-end", html)
+        self.assertIn("开场CG结束", html)
+        self.assertIn("0:42", html)
 
     def test_timeline_selection_moves_between_visible_slices(self):
         result = self.run_node(
@@ -1574,20 +1861,7 @@ class ViewerJavascriptBehaviorTests(unittest.TestCase):
             result,
         )
 
-    def test_repeated_option_population_replaces_options_and_binds_once(self):
-        expression = """
-        (() => {
-          const select={
-            options:[{value:''}],
-            append(option){this.options.push(option);}
-          };
-          const doc={createElement(){return {};}};
-          viewer.replaceSelectOptions(select,['教学','探索'],doc);
-          viewer.replaceSelectOptions(select,['教学'],doc);
-          return select.options.map(option=>option.value);
-        })()
-        """
-        self.assertEqual(["", "教学"], self.run_node(expression))
+    def test_timeline_click_handler_is_replaced_instead_of_accumulated(self):
         script = (ROOT / "assets" / "viewer.js").read_text(encoding="utf-8")
         self.assertIn("overviewTrack.onclick =", script)
         self.assertNotIn('overviewTrack.addEventListener("click"', script)

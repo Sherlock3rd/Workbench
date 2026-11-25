@@ -1,0 +1,167 @@
+{
+  "date": "2026-10-15",
+  "chapters": 8,
+  "inline_images": 3,
+  "internal_links": 57,
+  "broken_internal_links": [],
+  "han_characters": 12472,
+  "sources": [
+    {
+      "id": "S01",
+      "http_status": 200,
+      "bytes": 1032883,
+      "final_url": "https://apps.apple.com/us/app/whiteout-survival/id6443575749"
+    },
+    {
+      "id": "S02",
+      "http_status": 200,
+      "bytes": 7714,
+      "final_url": "https://whiteoutsurvival.centurygames.com/"
+    },
+    {
+      "id": "S03",
+      "http_status": 200,
+      "bytes": 52521,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8048-combat-faq/"
+    },
+    {
+      "id": "S04",
+      "http_status": 200,
+      "bytes": 50801,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/6548-facility/"
+    },
+    {
+      "id": "S05",
+      "http_status": 200,
+      "bytes": 51511,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8015-castle-battle/"
+    },
+    {
+      "id": "S06",
+      "http_status": 200,
+      "bytes": 51612,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/6527-fortress-battles/"
+    },
+    {
+      "id": "S07",
+      "http_status": 200,
+      "bytes": 61058,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/section/1260-beast-hunting/"
+    },
+    {
+      "id": "S08",
+      "http_status": 200,
+      "bytes": 56214,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/section/1453-crazy-joe/"
+    },
+    {
+      "id": "S09",
+      "http_status": 200,
+      "bytes": 68486,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/section/1264-foundry/"
+    },
+    {
+      "id": "S10",
+      "http_status": 200,
+      "bytes": 50934,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/6584-foundry-battle-return-mechanism/"
+    },
+    {
+      "id": "S11",
+      "http_status": 200,
+      "bytes": 50637,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/7874-what-is-canyon-clash/"
+    },
+    {
+      "id": "S12",
+      "http_status": 200,
+      "bytes": 86296,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/section/1549-state-of-power/?app_id=centurygames_app_20201014110516921-0d2912da16de289&faq_id=centurygames_faq_20201228034041968-40ee5bc6972cc2d&is_preview=false&is_sdkx=false&language=es&p=web&platform_id=centurygames_platform_20200701164152748-cce1abb0ca39aa2&platform_type=ios"
+    },
+    {
+      "id": "S13",
+      "http_status": 200,
+      "bytes": 51934,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8149-how-many-phases-are-there-in-state-transfer/"
+    },
+    {
+      "id": "S14",
+      "http_status": 200,
+      "bytes": 51207,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8150-special-invites-ordinary-invites/"
+    },
+    {
+      "id": "S15",
+      "http_status": 200,
+      "bytes": 51072,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8075-what-factors-are-at-play-in-state-merger/"
+    },
+    {
+      "id": "S16",
+      "http_status": 200,
+      "bytes": 50428,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8053-what-is-daybreak-island/"
+    },
+    {
+      "id": "S17",
+      "http_status": 200,
+      "bytes": 50806,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8055-how-to-increase-island-prosperity/"
+    },
+    {
+      "id": "S18",
+      "http_status": 200,
+      "bytes": 50321,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/6719-what-is-gear-ascension/"
+    },
+    {
+      "id": "S19",
+      "http_status": 200,
+      "bytes": 50719,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/6720-how-to-unlock-gear-ascension/"
+    },
+    {
+      "id": "S20",
+      "http_status": 200,
+      "bytes": 49970,
+      "final_url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/6718-what-is-mithril/"
+    },
+    {
+      "id": "S21",
+      "http_status": 200,
+      "bytes": 89695,
+      "final_url": "https://www.whiteoutsurvivalwiki.com/territory/alliance-territory/"
+    },
+    {
+      "id": "S22",
+      "http_status": 200,
+      "bytes": 168775,
+      "final_url": "https://www.whiteoutsurvival.wiki/heroes/"
+    },
+    {
+      "id": "S23",
+      "result": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1028)>"
+    },
+    {
+      "id": "S24",
+      "result": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1028)>"
+    },
+    {
+      "id": "S25",
+      "result": "HTTP Error 403: Blocked"
+    },
+    {
+      "id": "S26",
+      "result": "HTTP Error 403: Blocked"
+    },
+    {
+      "id": "S27",
+      "http_status": 200,
+      "bytes": 116623,
+      "final_url": "https://www.centurygames.com/whiteout-survival-guess-who-i-am/"
+    }
+  ],
+  "html_sha256": "97c36c5127c561c5f39a82e5036c6485597a2758beac791239ecb7383a20ac7c",
+  "framework_sha256": "5949ffefff424cd7479952dcb8ac12665b3033c5c5b9e9341c0d6476f0b6f87e",
+  "note": "HTTP reachability is separate from browser/web-tool content verification. Some sites may restrict automated clients; no failed check is claimed as a verified live link."
+}

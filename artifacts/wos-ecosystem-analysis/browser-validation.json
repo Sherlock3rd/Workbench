@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-15",
+  "browser": "Codex in-app browser",
+  "url": "http://127.0.0.1:8767/",
+  "viewports": [
+    {"width":1280,"height":720,"documentClientWidth":1265,"documentScrollWidth":1265},
+    {"width":390,"height":844,"documentClientWidth":375,"documentScrollWidth":375},
+    {"width":844,"height":390,"documentClientWidth":829,"documentScrollWidth":829}
+  ],
+  "imageLoad": "All four embedded images decoded after scrolling; lower images use lazy loading.",
+  "chapters":20,
+  "sources":27,
+  "expandCollapse": {"total":15,"expanded":15,"collapsedAfterCheck":true},
+  "search": {"query":"净恢复消耗","matches":["income"],"navigationClearsFilter":true},
+  "simulator": {"initialGrowth":120,"initialBalance":40,"highLossGrowth":-90,"highLossBalance":-170,"resetPassed":true},
+  "consoleWarningsAndErrors":[],
+  "viewportOverrideReset":true,
+  "printExportTested":false,
+  "liveGameplayTested":false
+}

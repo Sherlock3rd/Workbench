@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** 在不改变情绪曲线的前提下，用渐进期待和重复疲劳修正橙色体验实际强度，并基于修正后分数重算整体趋势。
+**Goal:** 在不改变橙色情绪曲线的前提下，用渐进期待和重复疲劳修正蓝色体验实际强度，并基于修正后分数重算整体趋势。
 
 **Architecture:** 新建独立的 `experience_adjustment.py` 负责纯函数计算和参数读取，`analysis_model.py` 只负责严格契约校验，`viewer.js` 只消费已验证的 `effective_score`。三款基准游戏通过固定网格校准生成全局参数文件；参数锁定后再迁移 AOO/Beboo，并只构建本地盲测预览。
 
@@ -12,7 +12,7 @@
 
 - 情绪曲线、剧情高潮和心流高点判断完全不变。
 - 原始 `experience.score` 逐点保持不变；它是即时体验基线。
-- 橙线和趋势线都使用派生的 `effective_score`。
+- 蓝色体验线和趋势线都使用派生的 `effective_score`；橙色情绪线保持原算法。
 - `effective_score = clamp(score + progression_bonus - repetition_penalty, 0, 5)`，按半入一位小数。
 - 时间片开始时间 `<= 1200` 秒时重复惩罚恒为 0。
 - 同类有效重复次数 `<= 5` 时重复惩罚恒为 0；第 6 次起才可能衰减。
@@ -341,7 +341,7 @@ git commit -m "feat: validate effective experience context"
 
 **Interfaces:**
 - Consumes: Task 2 已验证的 `experience.effective_score` 和 `adjustments`。
-- Produces: 橙线、阶段均值回归、Tooltip 和口径说明中的有效体验视图。
+- Produces: 蓝色体验线、阶段均值回归、Tooltip 和口径说明中的有效体验视图。
 
 - [ ] **Step 1: 写查看器失败测试**
 
@@ -404,7 +404,7 @@ Tooltip 使用这些字段，不在浏览器端重算算法。
 
 `viewer.html` 的可折叠说明明确写出：
 
-- 橙线为有效体验强度。
+- 蓝色体验线为有效体验强度。
 - 原始即时分保留在 Tooltip。
 - 前 20 分钟或同类前 5 次不衰减。
 - `partial_break/full_break` 的恢复语义。

@@ -1,0 +1,67 @@
+HTTP/1.1 302 Found
+Date: Mon, 29 Jun 2026 09:46:18 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Length: 23
+Connection: keep-alive
+Set-Cookie: AWSALB=CeK6fXJLoW+9p/CfpjlrqIVOn3xSV8SLmFVn6SF24ClYR96CouP1ktxbg4+fXjjEEph63Eb0Iao340Z0vM574ldGldiupfi8zCymGHmwZJ5dfnlgo3P2EaEYgh2t; Expires=Mon, 06 Jul 2026 09:46:18 GMT; Path=/
+Set-Cookie: AWSALBCORS=CeK6fXJLoW+9p/CfpjlrqIVOn3xSV8SLmFVn6SF24ClYR96CouP1ktxbg4+fXjjEEph63Eb0Iao340Z0vM574ldGldiupfi8zCymGHmwZJ5dfnlgo3P2EaEYgh2t; Expires=Mon, 06 Jul 2026 09:46:18 GMT; Path=/; SameSite=None; Secure
+Content-Security-Policy: default-src 'self' machinations.io *.machinations.io;script-src 'self' machinations.io *.machinations.io 'unsafe-inline' https://pay.google.com https://*.stripe.com *.google.com https://www.gstatic.com https://www.googletagmanager.com https://*.google-analytics.com *.mixpanel.com https://js.hscollectedforms.net https://js.hsadspixel.net https://js.hs-banner.com https://js-na1.hs-scripts.com https://js.hs-analytics.net *.intercom.io https://js.intercomcdn.com https://snap.licdn.com https://public.profitwell.com https://*.youtube.com https://payments-eu.amazon.com;script-src-attr 'unsafe-inline';style-src 'self' machinations.io *.machinations.io 'unsafe-inline';img-src * data: blob:;connect-src 'self' machinations.io *.machinations.io https://*.stripe.com https://pay.google.com wss://primary-realtime.intercom-messenger.com https://extreme-ip-lookup.com https://*.google-analytics.com *.mixpanel.com https://*.hubspot.com https://*.hubapi.com https://*.intercom.io wss://*.intercom.io https://stats.g.doubleclick.net https://www2.profitwell.com https://api.binance.com/ https://api.opensea.io/ https://forms.hscollectedforms.net https://docs.google.com/ https://*.oribi.io https://raw.githubusercontent.com https://api.binance.com/ https://api.opensea.io/ https://*.google.com https://uploads.intercomcdn.com/ https://mocki.io/ https://apis.killabears.com/ https://jsonbin.io https://*.jsonbin.io/ https://jsonkeeper.com/ https://opensheet.elk.sh/ https://*.google-analytics.com https://*.linkedin.com https://*.sharepoint.com/ https://*.intercomcdn.com/;frame-src 'self' machinations.io *.machinations.io https://pay.google.com https://*.stripe.com *.google.com https://content.googleapis.com/ https://www.youtube.com https://lu.ma *.mixpanel.com https://intercom-sheets.com https://*.typeform.com https://i.giphy.com/;object-src 'none';frame-ancestors *;upgrade-insecure-requests;base-uri 'self';block-all-mixed-content;font-src 'self' https: data:
+Access-Control-Allow-Origin: https://my.machinations.io
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, App-Version, Authorization, X-Client-Id
+Access-Control-Allow-Methods: GET, HEAD, PUT, PATCH, POST, DELETE
+Access-Control-Allow-Credentials: true
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Access-Control-Max-Age: 7200
+Permissions-Policy: browsing-topics=()
+Set-Cookie: _csrf=CC3KfQ0KKoYGS7zL7LQ3qhz9; Path=/
+Set-Cookie: XSRF-TOKEN=UojBDiAV-Jr19YkOm35J_Au1Z9WWc_8rapfc; Path=/; HttpOnly; Secure
+Set-Cookie: XSRF-TOKEN=UojBDiAV-Jr19YkOm35J_Au1Z9WWc_8rapfc; Path=/; HttpOnly; Secure
+App-Version: v26.6.3.48fc62a7c
+Location: /
+Vary: Accept, Accept-Encoding
+
+HTTP/1.1 302 Found
+Date: Mon, 29 Jun 2026 09:46:19 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Length: 28
+Connection: keep-alive
+Set-Cookie: AWSALB=nJLB6pkk6Jn3GSNQEdidXAwuDjyCz0u5Da6q4p5D+bjuIUHUgT+FscSSPs14k7tOr2YRrJK+YHlC8vgGo++MDPQJjRdUy8HfxNtl9lyI7wjGKoqLjibpbUTF9Ah/; Expires=Mon, 06 Jul 2026 09:46:19 GMT; Path=/
+Set-Cookie: AWSALBCORS=nJLB6pkk6Jn3GSNQEdidXAwuDjyCz0u5Da6q4p5D+bjuIUHUgT+FscSSPs14k7tOr2YRrJK+YHlC8vgGo++MDPQJjRdUy8HfxNtl9lyI7wjGKoqLjibpbUTF9Ah/; Expires=Mon, 06 Jul 2026 09:46:19 GMT; Path=/; SameSite=None; Secure
+Content-Security-Policy: default-src 'self' machinations.io *.machinations.io;script-src 'self' machinations.io *.machinations.io 'unsafe-inline' https://pay.google.com https://*.stripe.com *.google.com https://www.gstatic.com https://www.googletagmanager.com https://*.google-analytics.com *.mixpanel.com https://js.hscollectedforms.net https://js.hsadspixel.net https://js.hs-banner.com https://js-na1.hs-scripts.com https://js.hs-analytics.net *.intercom.io https://js.intercomcdn.com https://snap.licdn.com https://public.profitwell.com https://*.youtube.com https://payments-eu.amazon.com;script-src-attr 'unsafe-inline';style-src 'self' machinations.io *.machinations.io 'unsafe-inline';img-src * data: blob:;connect-src 'self' machinations.io *.machinations.io https://*.stripe.com https://pay.google.com wss://primary-realtime.intercom-messenger.com https://extreme-ip-lookup.com https://*.google-analytics.com *.mixpanel.com https://*.hubspot.com https://*.hubapi.com https://*.intercom.io wss://*.intercom.io https://stats.g.doubleclick.net https://www2.profitwell.com https://api.binance.com/ https://api.opensea.io/ https://forms.hscollectedforms.net https://docs.google.com/ https://*.oribi.io https://raw.githubusercontent.com https://api.binance.com/ https://api.opensea.io/ https://*.google.com https://uploads.intercomcdn.com/ https://mocki.io/ https://apis.killabears.com/ https://jsonbin.io https://*.jsonbin.io/ https://jsonkeeper.com/ https://opensheet.elk.sh/ https://*.google-analytics.com https://*.linkedin.com https://*.sharepoint.com/ https://*.intercomcdn.com/;frame-src 'self' machinations.io *.machinations.io https://pay.google.com https://*.stripe.com *.google.com https://content.googleapis.com/ https://www.youtube.com https://lu.ma *.mixpanel.com https://intercom-sheets.com https://*.typeform.com https://i.giphy.com/;object-src 'none';frame-ancestors *;upgrade-insecure-requests;base-uri 'self';block-all-mixed-content;font-src 'self' https: data:
+Access-Control-Allow-Origin: https://my.machinations.io
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, App-Version, Authorization, X-Client-Id
+Access-Control-Allow-Methods: GET, HEAD, PUT, PATCH, POST, DELETE
+Access-Control-Allow-Credentials: true
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Access-Control-Max-Age: 7200
+Permissions-Policy: browsing-topics=()
+Set-Cookie: _csrf=cxkAPhQg7DQ3JeKv3umKICy8; Path=/
+Set-Cookie: XSRF-TOKEN=hsUnOhkE--lc91vSVHTCFxPJYArvwwXRMEWA; Path=/; HttpOnly; Secure
+Set-Cookie: XSRF-TOKEN=hsUnOhkE--lc91vSVHTCFxPJYArvwwXRMEWA; Path=/; HttpOnly; Secure
+App-Version: v26.6.3.48fc62a7c
+Location: /login
+Vary: Accept, Accept-Encoding
+
+HTTP/1.1 200 OK
+Date: Mon, 29 Jun 2026 09:46:19 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 8804
+Connection: keep-alive
+Set-Cookie: AWSALB=NUYMjYZ3bD/+QORPQK0CTVdI+vTm2bUJKpWp3CwR235iMn8rlTg6+eL52B55X/1RrLr3sxcvBszWQ5GzwhYq0lLTVIhd9cni/XNoipAQroEz3qrFMCHz8huhknTF; Expires=Mon, 06 Jul 2026 09:46:19 GMT; Path=/
+Set-Cookie: AWSALBCORS=NUYMjYZ3bD/+QORPQK0CTVdI+vTm2bUJKpWp3CwR235iMn8rlTg6+eL52B55X/1RrLr3sxcvBszWQ5GzwhYq0lLTVIhd9cni/XNoipAQroEz3qrFMCHz8huhknTF; Expires=Mon, 06 Jul 2026 09:46:19 GMT; Path=/; SameSite=None; Secure
+Content-Security-Policy: default-src 'self' machinations.io *.machinations.io;script-src 'self' machinations.io *.machinations.io 'unsafe-inline' https://pay.google.com https://*.stripe.com *.google.com https://www.gstatic.com https://www.googletagmanager.com https://*.google-analytics.com *.mixpanel.com https://js.hscollectedforms.net https://js.hsadspixel.net https://js.hs-banner.com https://js-na1.hs-scripts.com https://js.hs-analytics.net *.intercom.io https://js.intercomcdn.com https://snap.licdn.com https://public.profitwell.com https://*.youtube.com https://payments-eu.amazon.com;script-src-attr 'unsafe-inline';style-src 'self' machinations.io *.machinations.io 'unsafe-inline';img-src * data: blob:;connect-src 'self' machinations.io *.machinations.io https://*.stripe.com https://pay.google.com wss://primary-realtime.intercom-messenger.com https://extreme-ip-lookup.com https://*.google-analytics.com *.mixpanel.com https://*.hubspot.com https://*.hubapi.com https://*.intercom.io wss://*.intercom.io https://stats.g.doubleclick.net https://www2.profitwell.com https://api.binance.com/ https://api.opensea.io/ https://forms.hscollectedforms.net https://docs.google.com/ https://*.oribi.io https://raw.githubusercontent.com https://api.binance.com/ https://api.opensea.io/ https://*.google.com https://uploads.intercomcdn.com/ https://mocki.io/ https://apis.killabears.com/ https://jsonbin.io https://*.jsonbin.io/ https://jsonkeeper.com/ https://opensheet.elk.sh/ https://*.google-analytics.com https://*.linkedin.com https://*.sharepoint.com/ https://*.intercomcdn.com/;frame-src 'self' machinations.io *.machinations.io https://pay.google.com https://*.stripe.com *.google.com https://content.googleapis.com/ https://www.youtube.com https://lu.ma *.mixpanel.com https://intercom-sheets.com https://*.typeform.com https://i.giphy.com/;object-src 'none';frame-ancestors *;upgrade-insecure-requests;base-uri 'self';block-all-mixed-content;font-src 'self' https: data:
+Access-Control-Allow-Origin: https://my.machinations.io
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, App-Version, Authorization, X-Client-Id
+Access-Control-Allow-Methods: GET, HEAD, PUT, PATCH, POST, DELETE
+Access-Control-Allow-Credentials: true
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Access-Control-Max-Age: 7200
+Permissions-Policy: browsing-topics=()
+Set-Cookie: _csrf=Vz_Jya_UY6rJFedlKn98oMzs; Path=/
+Set-Cookie: XSRF-TOKEN=4DE0KbHG-r9ttMQGgn5_bZ4SJJL_xko4o8k0; Path=/; HttpOnly; Secure
+Set-Cookie: XSRF-TOKEN=4DE0KbHG-r9ttMQGgn5_bZ4SJJL_xko4o8k0; Path=/; HttpOnly; Secure
+Set-Cookie: _machinations=s%3AYzJ6oarSm-an5gpl1O-L_2-H1jxes14j.ppwk4sHHywwQlxLdCtCuygA3c%2Fe3pN9aiD9xVTsAOT0; Path=/; HttpOnly; Secure; SameSite=Lax
+App-Version: v26.6.3.48fc62a7c
+ETag: W/"2264-ccG0VeUMG75HSt6Sr9uKw+sMB+A"
+Vary: Accept-Encoding
+

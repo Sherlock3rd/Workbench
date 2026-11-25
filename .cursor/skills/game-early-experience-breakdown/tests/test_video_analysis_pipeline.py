@@ -17,6 +17,7 @@ sys.path.insert(0, str(SCRIPTS))
 import analysis_model
 import extract_frames
 import video_timeline
+from experience_adjustment import expected_experience_fields, load_locked_parameters
 
 
 class VideoTimelineTests(unittest.TestCase):
@@ -129,8 +130,18 @@ class ExtractFramesTests(unittest.TestCase):
 
 
 def valid_global_curves(slices):
-    return {
+    locked_parameters = load_locked_parameters()
+    curves = {
         "scale": {"min": 0, "max": 5},
+        "experience_model": {
+            "version": "progression-repetition-v1",
+            "parameters": {
+                "progression_weight": locked_parameters.progression_weight,
+                "penalty_step": locked_parameters.penalty_step,
+                "penalty_cap": locked_parameters.penalty_cap,
+                "partial_recovery": locked_parameters.partial_recovery,
+            },
+        },
         "points": [
             {
                 "start": item["start"],
@@ -146,6 +157,15 @@ def valid_global_curves(slices):
                 },
                 "experience": {
                     "score": 3,
+                    "progression_pull": {
+                        "score": 2,
+                        "reason": "存在普通成长反馈",
+                    },
+                    "repetition_context": {
+                        "loop_family_id": "building_growth",
+                        "variation": "reinforcement",
+                        "reason": "继续基础建设循环",
+                    },
                     "basis": {
                         "gameplay_concentration": "存在连续有效操作",
                         "feedback_density": "操作后有明确反馈",
@@ -158,6 +178,20 @@ def valid_global_curves(slices):
             for item in slices
         ],
     }
+    expected = expected_experience_fields(
+        curves["points"], locked_parameters
+    )
+    for point, derived in zip(curves["points"], expected):
+        point["experience"]["effective_score"] = derived["effective_score"]
+        point["experience"]["adjustments"] = {
+            key: derived[key]
+            for key in (
+                "progression_bonus",
+                "repetition_penalty",
+                "effective_repeat_count",
+            )
+        }
+    return curves
 
 
 def valid_global_loops(slices):
@@ -284,13 +318,91 @@ def valid_analysis(duration=60.0):
     }
 
 
+def valid_context(data):
+    return {
+        "points": [
+            {
+                "slice_index": index,
+                "progression_pull": {
+                    "score": 3,
+                    "reason": "近期解锁目标可见",
+                },
+                "repetition_context": {
+                    "loop_family_id": "building_growth",
+                    "variation": "full_break" if index == 0 else "reinforcement",
+                    "reason": "首次建立建设玩法层" if index == 0 else "继续基础建设循环",
+                },
+            }
+            for index, _ in enumerate(data["slices"])
+        ]
+    }
+
+
 class AnalysisModelTests(unittest.TestCase):
+    def test_precise_timeline_milestones_are_validated(self):
+        data = valid_analysis(120.0)
+        data["timeline_milestones"] = [
+            {
+                "id": "slg-entry",
+                "type": "slg_entry",
+                "label": "进入SLG大地图",
+                "timestamp": 90.0,
+                "slice_index": 1,
+                "note": "跟随雷达热气球进入大地图。",
+            }
+        ]
+        analysis_model.validate_analysis(data)
+
+        data["timeline_milestones"][0]["timestamp"] = 121.0
+        with self.assertRaisesRegex(
+            analysis_model.AnalysisValidationError, "timeline_milestones|视频时长"
+        ):
+            analysis_model.validate_analysis(data)
+
+    def test_cg_end_timeline_milestone_is_valid(self):
+        data = valid_analysis(120.0)
+        data["timeline_milestones"] = [
+            {
+                "id": "opening-cg-end",
+                "type": "cg_end",
+                "label": "开场CG结束",
+                "timestamp": 42.5,
+                "slice_index": 0,
+                "note": "预渲染过场结束并恢复可操作界面。",
+            }
+        ]
+
+        analysis_model.validate_analysis(data)
+
+    def test_non_slg_map_entry_timeline_milestone_is_valid(self):
+        data = valid_analysis(120.0)
+        data["timeline_milestones"] = [
+            {
+                "id": "open-area-entry",
+                "type": "map_entry",
+                "label": "进入开放探索大地图",
+                "timestamp": 90.0,
+                "slice_index": 1,
+                "note": "区域地图与探索任务开始生效，但未进入SLG玩法。",
+            }
+        ]
+
+        analysis_model.validate_analysis(data)
+
     def test_valid_analysis_passes_and_json_round_trips_utf8(self):
         data = valid_analysis()
         analysis_model.validate_analysis(data)
         encoded = analysis_model.dumps_analysis(data)
         self.assertIn("阶段目标", encoded)
         self.assertEqual(data, json.loads(encoded))
+
+    def test_experience_model_is_required(self):
+        data = valid_analysis()
+        del data["global_curves"]["experience_model"]
+        with self.assertRaisesRegex(
+            analysis_model.AnalysisValidationError, "experience_model"
+        ):
+            analysis_model.validate_analysis(data)
 
     def test_global_loops_is_required_and_valid_graph_passes(self):
         data = valid_analysis(120.0)
@@ -311,6 +423,213 @@ class AnalysisModelTests(unittest.TestCase):
             analysis_model.AnalysisValidationError, "behaviors|行为"
         ):
             analysis_model.validate_analysis(data)
+
+    def test_experience_context_requires_existing_loop_family(self):
+        data = valid_analysis()
+        data["global_curves"]["points"][0]["experience"]["repetition_context"][
+            "loop_family_id"
+        ] = "missing"
+        with self.assertRaisesRegex(
+            analysis_model.AnalysisValidationError, "loop_family_id"
+        ):
+            analysis_model.validate_analysis(data)
+
+    def test_experience_context_allows_empty_loop_family(self):
+        data = valid_analysis()
+        experience = data["global_curves"]["points"][0]["experience"]
+        experience["repetition_context"]["loop_family_id"] = ""
+        derived = expected_experience_fields(
+            data["global_curves"]["points"],
+            load_locked_parameters(),
+        )[0]
+        experience["effective_score"] = derived["effective_score"]
+        experience["adjustments"] = {
+            key: derived[key]
+            for key in (
+                "progression_bonus",
+                "repetition_penalty",
+                "effective_repeat_count",
+            )
+        }
+
+        analysis_model.validate_analysis(data)
+        self.assertEqual(0, experience["adjustments"]["effective_repeat_count"])
+
+    def test_effective_score_must_match_derived_adjustments(self):
+        data = valid_analysis()
+        data["global_curves"]["points"][0]["experience"]["effective_score"] = 5
+        with self.assertRaisesRegex(
+            analysis_model.AnalysisValidationError, "effective_score|算法"
+        ):
+            analysis_model.validate_analysis(data)
+
+    def test_derived_experience_values_allow_only_tiny_float_noise(self):
+        data = valid_analysis()
+        experience = data["global_curves"]["points"][0]["experience"]
+        experience["effective_score"] += 5e-10
+        experience["adjustments"]["progression_bonus"] += 5e-10
+
+        analysis_model.validate_analysis(data)
+
+    def test_original_experience_score_is_not_rewritten(self):
+        import apply_experience_context
+
+        data = valid_analysis()
+        original = [
+            point["experience"]["score"]
+            for point in data["global_curves"]["points"]
+        ]
+        migrated = apply_experience_context.apply_context(data, valid_context(data))
+        self.assertEqual(
+            original,
+            [
+                point["experience"]["score"]
+                for point in migrated["global_curves"]["points"]
+            ],
+        )
+
+    def test_beboo_late_slices_use_visually_reviewed_scores_and_reasons(self):
+        beboo_path = (
+            ROOT.parents[2]
+            / "artifacts"
+            / "early-experience"
+            / "viewer"
+            / "data"
+            / "beboo.json"
+        )
+        if not beboo_path.exists():
+            beboo_path = ROOT.parents[2] / "data" / "beboo.json"
+        data = json.loads(beboo_path.read_text(encoding="utf-8"))
+        late_experience = [
+            point["experience"]
+            for point in data["global_curves"]["points"][30:38]
+        ]
+
+        self.assertEqual(
+            [1.9, 2.4, 2.9, 2.7, 3.3, 2.5, 3.3, 3.1],
+            [experience["score"] for experience in late_experience],
+        )
+        self.assertEqual(1.8, late_experience[2]["effective_score"])
+        self.assertEqual(2.2, late_experience[6]["effective_score"])
+        self.assertEqual(
+            [1, 1, 1, 0, 1, 3, 1, 0],
+            [
+                experience["progression_pull"]["score"]
+                for experience in late_experience
+            ],
+        )
+        self.assertEqual(
+            [
+                "combat-route",
+                "combat-route",
+                "combat-route",
+                "combat-route",
+                "combat-route",
+                "camp-prepare",
+                "combat-route",
+                "combat-route",
+            ],
+            [
+                experience["repetition_context"]["loop_family_id"]
+                for experience in late_experience
+            ],
+        )
+        self.assertEqual(
+            [
+                "reinforcement",
+                "reinforcement",
+                "reinforcement",
+                "reinforcement",
+                "reinforcement",
+                "partial_break",
+                "reinforcement",
+                "reinforcement",
+            ],
+            [
+                experience["repetition_context"]["variation"]
+                for experience in late_experience
+            ],
+        )
+
+        generic_phrases = ("按该片", "人工判断", "人工评分为")
+        for experience in late_experience:
+            reason_text = "\n".join(
+                [*experience["basis"].values(), experience["summary"]]
+            )
+            self.assertFalse(
+                any(phrase in reason_text for phrase in generic_phrases),
+                reason_text,
+            )
+
+    def test_narco_empire_has_valid_isolated_data_and_world_map_entry(self):
+        narco_path = (
+            ROOT.parents[2]
+            / "artifacts"
+            / "early-experience"
+            / "viewer"
+            / "data"
+            / "narco-empire.json"
+        )
+        if not narco_path.exists():
+            narco_path = ROOT.parents[2] / "data" / "narco-empire.json"
+
+        self.assertTrue(narco_path.exists(), narco_path)
+        data = json.loads(narco_path.read_text(encoding="utf-8"))
+        analysis_model.validate_analysis(data)
+
+        self.assertEqual(37, len(data["slices"]))
+        self.assertEqual(
+            "progression-repetition-v1",
+            data["global_curves"]["experience_model"]["version"],
+        )
+        slg_entries = [
+            item
+            for item in data["timeline_milestones"]
+            if item["type"] == "slg_entry"
+        ]
+        self.assertEqual(1, len(slg_entries))
+        self.assertEqual(34, slg_entries[0]["slice_index"])
+        self.assertGreaterEqual(slg_entries[0]["timestamp"], 3190.0)
+        self.assertLess(slg_entries[0]["timestamp"], 3240.0)
+        self.assertIn("坐标", slg_entries[0]["note"])
+        self.assertIn("联盟", slg_entries[0]["note"])
+
+    def test_last_war_excludes_external_capture_interruptions(self):
+        last_war_path = (
+            ROOT.parents[2]
+            / "artifacts"
+            / "early-experience"
+            / "viewer"
+            / "data"
+            / "last-war.json"
+        )
+        if not last_war_path.exists():
+            last_war_path = ROOT.parents[2] / "data" / "last-war.json"
+
+        self.assertTrue(last_war_path.exists(), last_war_path)
+        data = json.loads(last_war_path.read_text(encoding="utf-8"))
+        analysis_model.validate_analysis(data)
+
+        self.assertEqual(33, len(data["slices"]))
+        self.assertEqual(
+            "progression-repetition-v1",
+            data["global_curves"]["experience_model"]["version"],
+        )
+        exclusions = data["capture_exclusions"]
+        self.assertEqual(2, len(exclusions))
+        self.assertEqual(0.0, exclusions[0]["start"])
+        self.assertLessEqual(exclusions[0]["end"], 3.5)
+        self.assertGreaterEqual(exclusions[1]["start"], 2618.0)
+        self.assertGreater(exclusions[1]["end"], exclusions[1]["start"])
+        self.assertTrue(
+            all(item["reason"] == "external_capture_interruption" for item in exclusions)
+        )
+        interruption_text = " ".join(
+            point["experience"]["basis"]["interruption"]
+            for point in data["global_curves"]["points"]
+        )
+        self.assertNotIn("控制中心", interruption_text)
+        self.assertNotIn("录屏", interruption_text)
 
     def test_global_loop_confidence_equals_lowest_referenced_slice(self):
         data = valid_analysis(120.0)
@@ -545,6 +864,19 @@ class AnalysisModelTests(unittest.TestCase):
         ):
             analysis_model.validate_analysis(data)
 
+    def test_global_loop_end_may_mark_an_exact_exit_inside_its_slice(self):
+        data = valid_analysis(120.0)
+        data["global_loops"]["scope"]["end"] = 119.0
+
+        analysis_model.validate_analysis(data)
+
+        data = valid_analysis(120.0)
+        data["global_loops"]["scope"]["end"] = 119.0
+        core_loop = data["global_loops"]["nodes"][1]
+        core_loop["slice_indices"] = [0, 1]
+
+        analysis_model.validate_analysis(data)
+
         data = valid_analysis()
         data["global_loops"]["nodes"].insert(
             -1,
@@ -634,13 +966,20 @@ class AnalysisModelTests(unittest.TestCase):
 
     def test_frost_global_loops_use_seventeen_typed_micro_loops_before_slg(self):
         frost_path = (
-            ROOT.parents[1]
-            / "tmp"
-            / "frost-breakdown"
-            / "analysis.final.validated.json"
+            ROOT.parents[2]
+            / "artifacts"
+            / "early-experience"
+            / "viewer"
+            / "data"
+            / "frost.json"
         )
         if not frost_path.exists():
-            frost_path = ROOT.parents[2] / "data" / "frost.json"
+            frost_path = (
+                ROOT.parents[1]
+                / "tmp"
+                / "frost-breakdown"
+                / "analysis.final.validated.json"
+            )
         if not frost_path.exists():
             frost_path = (
                 ROOT.parents[2]
@@ -650,6 +989,8 @@ class AnalysisModelTests(unittest.TestCase):
                 / "data"
                 / "frost.json"
             )
+        if not frost_path.exists():
+            frost_path = ROOT.parents[2] / "data" / "frost.json"
         data = json.loads(frost_path.read_text(encoding="utf-8"))
         self.assertEqual(1500, data["global_loops"]["scope"]["end"])
         micro_loops = [
@@ -735,17 +1076,100 @@ class AnalysisModelTests(unittest.TestCase):
                 for edge in data["global_loops"]["edges"]
             )
         )
-        analysis_model.validate_analysis(data)
+        self.assertEqual(
+            {
+                "type": "slg_entry",
+                "timestamp": 1510.0,
+                "slice_index": 25,
+            },
+            {
+                key: data["timeline_milestones"][0][key]
+                for key in ("type", "timestamp", "slice_index")
+            },
+        )
+        if "experience_model" in data["global_curves"]:
+            analysis_model.validate_analysis(data)
+
+    def test_aoo_records_titan_plan_unlock_from_visible_main_frame(self):
+        aoo_path = (
+            ROOT.parents[2]
+            / "artifacts"
+            / "early-experience"
+            / "viewer"
+            / "data"
+            / "aoo.json"
+        )
+        if not aoo_path.exists():
+            aoo_path = ROOT.parents[2] / "data" / "aoo.json"
+        data = json.loads(aoo_path.read_text(encoding="utf-8"))
+        target_slice = data["slices"][6]
+        dimension_facts = "\n".join(
+            value["fact"] for value in target_slice["dimensions"].values()
+        )
+
+        self.assertEqual(1738.5, data["global_loops"]["scope"]["end"])
+        self.assertEqual(386.0, target_slice["main_frame"]["timestamp"])
+        self.assertIn("泰坦", dimension_facts)
+        self.assertTrue(
+            any(
+                385.0 <= frame["timestamp"] <= 400.0
+                for frame in target_slice["evidence_frames"]
+            )
+        )
+        self.assertTrue(
+            any(
+                "泰坦" in f"{node['title']} {node['summary']}"
+                and 6 in node["slice_indices"]
+                for node in data["global_loops"]["nodes"]
+                if node["type"] == "micro_loop"
+            )
+        )
+        if "experience_model" in data["global_curves"]:
+            analysis_model.validate_analysis(data)
+
+    def test_aoo_does_not_collapse_slice_nineteen_battle_into_building_loop(self):
+        aoo_path = (
+            ROOT.parents[2]
+            / "artifacts"
+            / "early-experience"
+            / "viewer"
+            / "data"
+            / "aoo.json"
+        )
+        if not aoo_path.exists():
+            aoo_path = ROOT.parents[2] / "data" / "aoo.json"
+        data = json.loads(aoo_path.read_text(encoding="utf-8"))
+        target_slice = data["slices"][19]
+        core_loop_fact = target_slice["dimensions"]["核心循环"]["fact"]
+
+        self.assertIn("战斗", core_loop_fact)
+        self.assertTrue(
+            any(
+                node["loop_family_id"] == "expedition_progression"
+                and 19 in node["slice_indices"]
+                for node in data["global_loops"]["nodes"]
+                if node["type"] == "micro_loop"
+            )
+        )
+        if "experience_model" in data["global_curves"]:
+            analysis_model.validate_analysis(data)
 
     def test_sanbing_records_mother_death_as_exact_second_climax(self):
         sanbing_path = (
-            ROOT.parents[1]
-            / "tmp"
-            / "sanbing-breakdown"
-            / "analysis.validated.json"
+            ROOT.parents[2]
+            / "artifacts"
+            / "early-experience"
+            / "viewer"
+            / "data"
+            / "sanbing.json"
         )
         if not sanbing_path.exists():
-            sanbing_path = ROOT.parents[2] / "data" / "sanbing.json"
+            sanbing_path = (
+                ROOT.parents[1]
+                / "tmp"
+                / "sanbing-breakdown"
+                / "analysis.validated.json"
+            )
         if not sanbing_path.exists():
             sanbing_path = (
                 ROOT.parents[2]
@@ -755,6 +1179,8 @@ class AnalysisModelTests(unittest.TestCase):
                 / "data"
                 / "sanbing.json"
             )
+        if not sanbing_path.exists():
+            sanbing_path = ROOT.parents[2] / "data" / "sanbing.json"
         data = json.loads(sanbing_path.read_text(encoding="utf-8"))
         target_slice = data["slices"][7]
         target_curve = data["global_curves"]["points"][7]
@@ -776,6 +1202,19 @@ class AnalysisModelTests(unittest.TestCase):
         self.assertEqual(5, target_curve["emotion"]["narrative_score"])
         self.assertEqual(5, target_curve["emotion"]["intensity"])
         self.assertEqual("negative", target_curve["emotion"]["valence"])
+        self.assertEqual(
+            {
+                "type": "slg_entry",
+                "timestamp": 2160.0,
+                "slice_index": 31,
+            },
+            {
+                key: data["timeline_milestones"][0][key]
+                for key in ("type", "timestamp", "slice_index")
+            },
+        )
+        if "experience_model" in data["global_curves"]:
+            analysis_model.validate_analysis(data)
 
     def test_invalid_json_is_rejected(self):
         with self.assertRaises(analysis_model.AnalysisValidationError):

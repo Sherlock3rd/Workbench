@@ -1,0 +1,191 @@
+[
+  {
+    "id": "S01",
+    "title": "官方商店：产品描述、当前展示图与更新说明",
+    "url": "https://apps.apple.com/us/app/whiteout-survival/id6443575749",
+    "type": "官方 / 动态页面",
+    "note": "2026-10-15 浏览器实读；展示图为捕鱼经营。版本号、日期和更新文案存在展示不一致，不据此确定全服上线日。"
+  },
+  {
+    "id": "S02",
+    "title": "WOS 官方网站：Game Features",
+    "url": "https://whiteoutsurvival.centurygames.com/",
+    "type": "官方 / 宣传视觉",
+    "note": "已读取并保存 5 张官方宣传图；均不冒充实机截图。"
+  },
+  {
+    "id": "S03",
+    "title": "Combat FAQ：集结、驻防与伤亡",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8048-combat-faq/",
+    "type": "官方 / 规则",
+    "note": "官方页面本次可读取；支持集结技能结构及不同战斗伤亡规则。"
+  },
+  {
+    "id": "S04",
+    "title": "Facility：设施占领",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/6548-facility/",
+    "type": "官方 / 规则",
+    "note": "支持领土连接、设施加成及分级伤亡；较早说明，以客户端为最终口径。"
+  },
+  {
+    "id": "S05",
+    "title": "Castle Battle：太阳城争夺",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8015-castle-battle/",
+    "type": "官方 / 规则",
+    "note": "支持城堡、炮塔、遗迹行军与执政官关系。"
+  },
+  {
+    "id": "S06",
+    "title": "Fortress Battles：据点／要塞争夺",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/6527-fortress-battles/",
+    "type": "官方 / 规则",
+    "note": "保留英文名称避免不同中文译名造成奖励等级混淆。"
+  },
+  {
+    "id": "S07",
+    "title": "Beast Hunting / Bear Hunt",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/section/1260-beast-hunting/",
+    "type": "官方 / 规则索引",
+    "note": "支持联盟组织、参与资格和集结相关条目；命名以页面为准。"
+  },
+  {
+    "id": "S08",
+    "title": "Crazy Joe",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/section/1453-crazy-joe/",
+    "type": "官方 / 规则索引",
+    "note": "支持联盟内开启、熔炉门槛与防守失败退出机制。"
+  },
+  {
+    "id": "S09",
+    "title": "Foundry：参赛、匹配与时段",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/section/1264-foundry/",
+    "type": "官方 / 规则索引",
+    "note": "支持军团成员筛选、投票、战力匹配和替补奖励。"
+  },
+  {
+    "id": "S10",
+    "title": "Foundry Battle return mechanism",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/6584-foundry-battle-return-mechanism/",
+    "type": "官方 / 规则",
+    "note": "支持离场治疗与返回等待；不据此泛化为所有赛事无损。"
+  },
+  {
+    "id": "S11",
+    "title": "What is Canyon Clash?",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/7874-what-is-canyon-clash/",
+    "type": "官方 / 规则",
+    "note": "支持月度特殊联盟战场、两个军团与不同时段。"
+  },
+  {
+    "id": "S12",
+    "title": "State of Power：官方历史索引",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/section/1549-state-of-power/?app_id=centurygames_app_20201014110516921-0d2912da16de289&faq_id=centurygames_faq_20201228034041968-40ee5bc6972cc2d&is_preview=false&is_sdkx=false&language=es&p=web&platform_id=centurygames_platform_20200701164152748-cce1abb0ca39aa2&platform_type=ios",
+    "type": "官方索引缓存 / 有缺口",
+    "note": "搜索服务可读到准备、战斗、救治摘要；无参数索引为空，8581/8582 等正文返回 404。仅作历史结构证据，不确认当前具体时长或比例。"
+  },
+  {
+    "id": "S13",
+    "title": "State Transfer：三个阶段",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8149-how-many-phases-are-there-in-state-transfer/",
+    "type": "官方 / 规则",
+    "note": "支持迁服门槛、邀请与开放转移。"
+  },
+  {
+    "id": "S14",
+    "title": "Special Invites & Ordinary Invites",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8150-special-invites-ordinary-invites/",
+    "type": "官方 / 规则",
+    "note": "支持超门槛玩家需特殊邀请；不将旧名额写成全服现行参数。"
+  },
+  {
+    "id": "S15",
+    "title": "State Merger：主要考虑因素",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8075-what-factors-are-at-play-in-state-merger/",
+    "type": "官方 / 规则",
+    "note": "活跃与进度是合服考虑因素；不等于完整合服算法。"
+  },
+  {
+    "id": "S16",
+    "title": "What is Daybreak Island?",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8053-what-is-daybreak-island/",
+    "type": "官方 / 规则",
+    "note": "支持岛屿系统与熔炉 19 级入口。"
+  },
+  {
+    "id": "S17",
+    "title": "How to increase Island Prosperity?",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8055-how-to-increase-island-prosperity/",
+    "type": "官方 / 规则",
+    "note": "摆放和升级装饰提高繁荣度。"
+  },
+  {
+    "id": "S18",
+    "title": "Gear Ascension：装备晋升",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/6719-what-is-gear-ascension/",
+    "type": "官方 / 规则",
+    "note": "晋升提高现有装备等级与属性。"
+  },
+  {
+    "id": "S19",
+    "title": "Gear Ascension 解锁条件",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/6720-how-to-unlock-gear-ascension/",
+    "type": "官方 / 规则",
+    "note": "服龄与既有装备培养条件共同决定开放。"
+  },
+  {
+    "id": "S20",
+    "title": "Mithril：秘银用途",
+    "url": "https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/6718-what-is-mithril/",
+    "type": "官方 / 规则",
+    "note": "装备赋能材料。"
+  },
+  {
+    "id": "S21",
+    "title": "Alliance Territory：领土与地图",
+    "url": "https://www.whiteoutsurvivalwiki.com/territory/alliance-territory/",
+    "type": "社区 / 非官方保证",
+    "note": "支持联盟资源与个人资源区分、总部与旗帜布局；地图仅作社区结构参考。"
+  },
+  {
+    "id": "S22",
+    "title": "Hero：英雄代际目录",
+    "url": "https://www.whiteoutsurvival.wiki/heroes/",
+    "type": "社区 / 机制辅助",
+    "note": "用于确认英雄目录的代际组织；不引用精确全服开放日。"
+  },
+  {
+    "id": "S23",
+    "title": "Sensor Tower：2024 年 7 月十亿美元里程碑",
+    "url": "https://sensortower.com/blog/whiteout-survival-usd1-billion-milestone",
+    "type": "第三方估算 / 历史",
+    "note": "累计流水里程碑只说明历史商业规模，不能当作 2026 实时财务。"
+  },
+  {
+    "id": "S24",
+    "title": "Sensor Tower：2026 年 6 月全球榜单",
+    "url": "https://sensortower.com/ja/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-june-2026-JP",
+    "type": "第三方估算 / 有时间边界",
+    "note": "2026-07 发布，报告 2026-06 表现；非当前十月全渠道营收。"
+  },
+  {
+    "id": "S25",
+    "title": "玩家讨论：是否应将资源留到 SvS",
+    "url": "https://www.reddit.com/r/whiteoutsurvival/comments/1s6okbw/will_only_make_other_events_easy_to_rank_high/",
+    "type": "社区个案 / 非分布统计",
+    "note": "2026-03；展示个人成长与集体囤积要求冲突，不能外推占比。"
+  },
+  {
+    "id": "S26",
+    "title": "玩家讨论：离开低活跃联盟",
+    "url": "https://www.reddit.com/r/whiteoutsurvival/comments/1mrh9ym/",
+    "type": "社区个案 / 非分布统计",
+    "note": "2025-08；展示联盟礼物、活动效率与迁盟动机。"
+  },
+  {
+    "id": "S27",
+    "title": "WOS 官方公告：官方商店入口",
+    "url": "https://www.centurygames.com/whiteout-survival-guess-who-i-am/",
+    "type": "官方 / 渠道",
+    "note": "2026-06；可确认官网商店入口存在，不能推断直充占比。"
+  }
+]
