@@ -1,0 +1,281 @@
+[
+  {
+    "sheet": "局外活动",
+    "index": 1,
+    "path": "images/02-01.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D29",
+    "sha256": "4117c7a51452dcd72b02ac9877f10420dee44f2a5fffc03c40dfde93864add68"
+  },
+  {
+    "sheet": "局外活动",
+    "index": 2,
+    "path": "images/02-02.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D92",
+    "sha256": "c8123d2be1a3a595cd88f25e06ed62805a60ec577ffd7045b097935f519a05e2"
+  },
+  {
+    "sheet": "局外活动",
+    "index": 3,
+    "path": "images/02-03.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D107",
+    "sha256": "0510d5e67c90b0f4c9dda10cf18e53b623c69eb242c37fa356c35e630fad5b25"
+  },
+  {
+    "sheet": "局外活动",
+    "index": 4,
+    "path": "images/02-04.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D48",
+    "sha256": "3b162c4a92c5185aee2373b041179ab07e8f2e5c3c2a57bb14fa50b8bea0e8ab"
+  },
+  {
+    "sheet": "局外活动",
+    "index": 5,
+    "path": "images/02-05.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D100",
+    "sha256": "28b5ea6e5a3933d3a87edfaa3da2bf6bddd321030fe22acdbec773a9c69a605d"
+  },
+  {
+    "sheet": "局外活动",
+    "index": 6,
+    "path": "images/02-06.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D38",
+    "sha256": "4db1adef95c0ce8b725aad114879854fab17dd779e1fc7a7b9f7d69cc53f6185"
+  },
+  {
+    "sheet": "局外活动",
+    "index": 7,
+    "path": "images/02-07.png",
+    "width": 1880,
+    "height": 520,
+    "anchor": "C3",
+    "sha256": "8b67da497a0bf22fc54c35f1d5de5e02c7c5161cd051a7714d123c8b03905b46"
+  },
+  {
+    "sheet": "局外活动",
+    "index": 8,
+    "path": "images/02-08.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D55",
+    "sha256": "384965b43bcb6f907ab523a16fc343f5b1329d5b019f8ede330398e30e11585b"
+  },
+  {
+    "sheet": "局内玩法",
+    "index": 1,
+    "path": "images/03-01.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D162",
+    "sha256": "61e0ce8d399f874d197a676e41c7e8a0446f01749319469d97bdbc74ba62ea2e"
+  },
+  {
+    "sheet": "局内玩法",
+    "index": 2,
+    "path": "images/03-02.png",
+    "width": 1880,
+    "height": 520,
+    "anchor": "C3",
+    "sha256": "3edebab8c383ef9a3db5b08ef69085cb1bc0563158c489cedd0be4b1e96354b3"
+  },
+  {
+    "sheet": "局内玩法",
+    "index": 3,
+    "path": "images/03-03.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D101",
+    "sha256": "cfb38fca70cd87c19f666a66970107d8eeb46d58cc437dba492911a2d1ace330"
+  },
+  {
+    "sheet": "局内玩法",
+    "index": 4,
+    "path": "images/03-04.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D35",
+    "sha256": "59332ad27d4852ffd543ff869580b850c0ea347166ae4cacf34cae462e9938e3"
+  },
+  {
+    "sheet": "局内玩法",
+    "index": 5,
+    "path": "images/03-05.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D128",
+    "sha256": "c8ac79338eecb49913091af1492a1a3c3be5680523f1d2ef34500fe1b9116b5c"
+  },
+  {
+    "sheet": "局内玩法",
+    "index": 6,
+    "path": "images/03-06.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D182",
+    "sha256": "65f582d8813cb85218def7ab788cea7b7d9fd04da7ab2bdb463526fa7246707f"
+  },
+  {
+    "sheet": "局内玩法",
+    "index": 7,
+    "path": "images/03-07.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D153",
+    "sha256": "0c1d1149eaffdd3867662bb4370d073f45630d53992d08db3fa75f491454c074"
+  },
+  {
+    "sheet": "局内玩法",
+    "index": 8,
+    "path": "images/03-08.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D72",
+    "sha256": "84a35ce790f49fe29c5c1ca46c4d9376675711fecebcd4bb33c8665551bb0542"
+  },
+  {
+    "sheet": "局内玩法",
+    "index": 9,
+    "path": "images/03-09.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "D44",
+    "sha256": "976eca6dc97b474eb0738e88a0e4e8542211c9b1fee887382b200c0f6be4aaa8"
+  },
+  {
+    "sheet": "关卡设计",
+    "index": 1,
+    "path": "images/04-01.png",
+    "width": 2200,
+    "height": 380,
+    "anchor": "C3",
+    "sha256": "f525535d195df1e4b2ac09b7d4a1c5e89c9e6ca7afba3d8162104fd9f5da9823"
+  },
+  {
+    "sheet": "美术需求",
+    "index": 1,
+    "path": "images/06-01.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "C61",
+    "sha256": "384965b43bcb6f907ab523a16fc343f5b1329d5b019f8ede330398e30e11585b"
+  },
+  {
+    "sheet": "美术需求",
+    "index": 2,
+    "path": "images/06-02.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "C33",
+    "sha256": "4db1adef95c0ce8b725aad114879854fab17dd779e1fc7a7b9f7d69cc53f6185"
+  },
+  {
+    "sheet": "美术需求",
+    "index": 3,
+    "path": "images/06-03.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "C138",
+    "sha256": "61e0ce8d399f874d197a676e41c7e8a0446f01749319469d97bdbc74ba62ea2e"
+  },
+  {
+    "sheet": "美术需求",
+    "index": 4,
+    "path": "images/06-04.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "C75",
+    "sha256": "c8ac79338eecb49913091af1492a1a3c3be5680523f1d2ef34500fe1b9116b5c"
+  },
+  {
+    "sheet": "美术需求",
+    "index": 5,
+    "path": "images/06-05.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "C105",
+    "sha256": "59332ad27d4852ffd543ff869580b850c0ea347166ae4cacf34cae462e9938e3"
+  },
+  {
+    "sheet": "美术需求",
+    "index": 6,
+    "path": "images/06-06.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "C121",
+    "sha256": "cfb38fca70cd87c19f666a66970107d8eeb46d58cc437dba492911a2d1ace330"
+  },
+  {
+    "sheet": "美术需求",
+    "index": 7,
+    "path": "images/06-07.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "C18",
+    "sha256": "4117c7a51452dcd72b02ac9877f10420dee44f2a5fffc03c40dfde93864add68"
+  },
+  {
+    "sheet": "美术需求",
+    "index": 8,
+    "path": "images/06-08.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "E138",
+    "sha256": "65f582d8813cb85218def7ab788cea7b7d9fd04da7ab2bdb463526fa7246707f"
+  },
+  {
+    "sheet": "美术需求",
+    "index": 9,
+    "path": "images/06-09.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "C89",
+    "sha256": "c8123d2be1a3a595cd88f25e06ed62805a60ec577ffd7045b097935f519a05e2"
+  },
+  {
+    "sheet": "美术需求",
+    "index": 10,
+    "path": "images/06-10.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "C132",
+    "sha256": "0c1d1149eaffdd3867662bb4370d073f45630d53992d08db3fa75f491454c074"
+  },
+  {
+    "sheet": "美术需求",
+    "index": 11,
+    "path": "images/06-11.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "E121",
+    "sha256": "84a35ce790f49fe29c5c1ca46c4d9376675711fecebcd4bb33c8665551bb0542"
+  },
+  {
+    "sheet": "美术需求",
+    "index": 12,
+    "path": "images/06-12.png",
+    "width": 3200,
+    "height": 2860,
+    "anchor": "C5",
+    "sha256": "44d97668c9f3d79d01b7830e1ac82559efa7d6b0c54f0fb2f2215285065202ae"
+  },
+  {
+    "sheet": "美术需求",
+    "index": 13,
+    "path": "images/06-13.png",
+    "width": 960,
+    "height": 540,
+    "anchor": "C47",
+    "sha256": "3b162c4a92c5185aee2373b041179ab07e8f2e5c3c2a57bb14fa50b8bea0e8ab"
+  }
+]

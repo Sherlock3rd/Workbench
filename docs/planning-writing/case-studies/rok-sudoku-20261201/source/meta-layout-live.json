@@ -1,0 +1,221 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "column_groups": [],
+    "column_widths": [
+      {
+        "cols": "A:B",
+        "type": "custom",
+        "width": 24
+      },
+      {
+        "cols": "C:F",
+        "type": "custom",
+        "width": 32
+      },
+      {
+        "cols": "G:T",
+        "type": "custom",
+        "width": 112
+      }
+    ],
+    "hidden_columns": [],
+    "hidden_rows": [],
+    "merged_cells": [
+      {
+        "range": "A1:T1"
+      },
+      {
+        "range": "C16:G16"
+      },
+      {
+        "range": "C74:G74"
+      },
+      {
+        "range": "C134:G134"
+      },
+      {
+        "range": "C147:G147"
+      },
+      {
+        "range": "C113:G113"
+      },
+      {
+        "range": "C64:G64"
+      }
+    ],
+    "range": "A1:T288",
+    "revision": 328,
+    "row_groups": [],
+    "row_heights": [
+      {
+        "height": 44,
+        "rows": "1:1",
+        "type": "custom"
+      },
+      {
+        "rows": "2:2",
+        "type": "auto"
+      },
+      {
+        "height": 29,
+        "rows": "3:12",
+        "type": "custom"
+      },
+      {
+        "rows": "13:13",
+        "type": "auto"
+      },
+      {
+        "height": 27,
+        "rows": "14:15",
+        "type": "default"
+      },
+      {
+        "height": 32,
+        "rows": "16:16",
+        "type": "custom"
+      },
+      {
+        "height": 27,
+        "rows": "17:28",
+        "type": "default"
+      },
+      {
+        "height": 354,
+        "rows": "29:29",
+        "type": "custom"
+      },
+      {
+        "height": 27,
+        "rows": "30:37",
+        "type": "default"
+      },
+      {
+        "height": 354,
+        "rows": "38:38",
+        "type": "custom"
+      },
+      {
+        "height": 27,
+        "rows": "39:47",
+        "type": "default"
+      },
+      {
+        "height": 354,
+        "rows": "48:48",
+        "type": "custom"
+      },
+      {
+        "height": 27,
+        "rows": "49:54",
+        "type": "default"
+      },
+      {
+        "height": 354,
+        "rows": "55:55",
+        "type": "custom"
+      },
+      {
+        "height": 27,
+        "rows": "56:63",
+        "type": "default"
+      },
+      {
+        "height": 32,
+        "rows": "64:64",
+        "type": "custom"
+      },
+      {
+        "height": 27,
+        "rows": "65:73",
+        "type": "default"
+      },
+      {
+        "height": 32,
+        "rows": "74:74",
+        "type": "custom"
+      },
+      {
+        "height": 27,
+        "rows": "75:91",
+        "type": "default"
+      },
+      {
+        "height": 354,
+        "rows": "92:92",
+        "type": "custom"
+      },
+      {
+        "height": 27,
+        "rows": "93:99",
+        "type": "default"
+      },
+      {
+        "height": 354,
+        "rows": "100:100",
+        "type": "custom"
+      },
+      {
+        "height": 27,
+        "rows": "101:106",
+        "type": "default"
+      },
+      {
+        "height": 354,
+        "rows": "107:107",
+        "type": "custom"
+      },
+      {
+        "height": 27,
+        "rows": "108:112",
+        "type": "default"
+      },
+      {
+        "height": 32,
+        "rows": "113:113",
+        "type": "custom"
+      },
+      {
+        "height": 27,
+        "rows": "114:133",
+        "type": "default"
+      },
+      {
+        "height": 32,
+        "rows": "134:134",
+        "type": "custom"
+      },
+      {
+        "height": 27,
+        "rows": "135:146",
+        "type": "default"
+      },
+      {
+        "height": 32,
+        "rows": "147:147",
+        "type": "custom"
+      },
+      {
+        "height": 27,
+        "rows": "148:165",
+        "type": "default"
+      },
+      {
+        "rows": "166:288",
+        "type": "auto"
+      }
+    ],
+    "sheet_id": "s4CRxv",
+    "sheet_name": "局外活动"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.79",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.79, run: lark-cli update"
+    }
+  }
+}

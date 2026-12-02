@@ -1,0 +1,145 @@
+[
+  {
+    "path": "screenshots/live-01-meta.png",
+    "sheet": "局外活动",
+    "sheet_id": "s4CRxv",
+    "region": "第 1–16 行附近",
+    "lesson": "业务流程压缩与本页职责",
+    "kind": "browser_screenshot",
+    "revision": 328,
+    "date": "2026-12-01",
+    "sha256": "1c651c448b91286e2d7541ff2bfd510772a36b5f132d64690c711f136add287a"
+  },
+  {
+    "path": "screenshots/live-02-overview.png",
+    "sheet": "总览",
+    "sheet_id": "0eCcBO",
+    "region": "第 1–15 行",
+    "lesson": "目标问答与章节层级",
+    "kind": "browser_screenshot",
+    "revision": 328,
+    "date": "2026-12-01",
+    "sha256": "a7c15770d5f44877d9c6b18d4ff3c76ce2e7e1cb8f48d91b98052be2ae546a7e"
+  },
+  {
+    "path": "screenshots/live-03-overview-scope.png",
+    "sheet": "总览",
+    "sheet_id": "0eCcBO",
+    "region": "第 12–26 行附近",
+    "lesson": "玩法解释接体验预期",
+    "kind": "browser_screenshot",
+    "revision": 328,
+    "date": "2026-12-01",
+    "sha256": "eef1ef25cefb5733b76a3e1dba7674302a8cdec0f097abfc2921e6f32429f5ed"
+  },
+  {
+    "path": "screenshots/live-04-rule-hierarchy.png",
+    "sheet": "局外活动",
+    "sheet_id": "s4CRxv",
+    "region": "第 16–29 行附近",
+    "lesson": "章节—摘要—主规则—细则",
+    "kind": "browser_screenshot",
+    "revision": 328,
+    "date": "2026-12-01",
+    "sha256": "2eb8a80dd7788d40846effcfc29a9cd3dae9d907876cd2836af7ea31f7f55412"
+  },
+  {
+    "path": "screenshots/live-05-ui-backfill.png",
+    "sheet": "局外活动",
+    "sheet_id": "s4CRxv",
+    "region": "第 29–38 行附近",
+    "lesson": "假图下方的显示、来源和跳转说明",
+    "kind": "browser_screenshot",
+    "revision": 328,
+    "date": "2026-12-01",
+    "sha256": "cc0c0e986cdd728f07540bf220220b0728ef381c211c010abfb0f1d6d59512a9"
+  },
+  {
+    "path": "screenshots/live-06-art-priority.png",
+    "sheet": "美术需求",
+    "sheet_id": "oUP7FT",
+    "region": "第 17–28 行",
+    "lesson": "左图、中优先级、右新增调整",
+    "kind": "browser_screenshot",
+    "revision": 328,
+    "date": "2026-12-01",
+    "sha256": "a2ee1225e0a82df115b519c5426575b83895d3a7fadff0c62aee8f81a260de81"
+  },
+  {
+    "path": "screenshots/live-07-tracking-purpose.png",
+    "sheet": "数据打点需求",
+    "sheet_id": "rXSHcR",
+    "region": "第 1–15 行",
+    "lesson": "先目标与承接目录",
+    "kind": "browser_screenshot",
+    "revision": 328,
+    "date": "2026-12-01",
+    "sha256": "57eab4f05159779ae2bda5448bab589949db6013b6573c4fa77d56607f0df4f8"
+  },
+  {
+    "path": "screenshots/live-08-tracking-grain.png",
+    "sheet": "数据打点需求",
+    "sheet_id": "rXSHcR",
+    "region": "第 14–28 行",
+    "lesson": "先记录生命周期，再字段",
+    "kind": "browser_screenshot",
+    "revision": 328,
+    "date": "2026-12-01",
+    "sha256": "d3b6c5c643cc68cab198400c51c98584287f2436c2aae1a4cacae133f00557a0"
+  },
+  {
+    "path": "screenshots/live-09-tracking-fields.png",
+    "sheet": "数据打点需求",
+    "sheet_id": "rXSHcR",
+    "region": "第 29–38 行附近",
+    "lesson": "枚举、计时、提示与异步结果",
+    "kind": "browser_screenshot",
+    "revision": 328,
+    "date": "2026-12-01",
+    "sha256": "81de7fadf0fc5cbe4f52b38c3d50bb915df935c3047991fb69b5ffb33e1b2c58"
+  },
+  {
+    "path": "screenshots/live-10-tracking-joins.png",
+    "sheet": "数据打点需求",
+    "sheet_id": "rXSHcR",
+    "region": "第 40–55 行附近",
+    "lesson": "跨表关联与统计口径",
+    "kind": "browser_screenshot",
+    "revision": 328,
+    "date": "2026-12-01",
+    "sha256": "bf33588956913dc6f58d5ad56b34a7a90b1a537bc99d21ee6aed682b362fbe97"
+  },
+  {
+    "path": "screenshots/live-11-level-matrix.png",
+    "sheet": "关卡设计",
+    "sheet_id": "TdhQ1I",
+    "region": "第 38–54 行附近",
+    "lesson": "逐关比较内容目标；右侧有视窗外列",
+    "kind": "browser_screenshot",
+    "revision": 328,
+    "date": "2026-12-01",
+    "sha256": "46ca62bac1a01c4348db454108e8c3fcad46931412809e9c7d894c21c142a5ed"
+  },
+  {
+    "path": "screenshots/live-12-config.png",
+    "sheet": "配置说明",
+    "sheet_id": "q7oIH6",
+    "region": "第 11–20 行附近",
+    "lesson": "归属与载体的跨行合并；右侧字段需横向阅读",
+    "kind": "browser_screenshot",
+    "revision": 328,
+    "date": "2026-12-01",
+    "sha256": "a73f65c519bf0b20fe225d81eb74ad43611dbb8c2419589aab330808c80a0026"
+  },
+  {
+    "path": "screenshots/live-13-changelog.png",
+    "sheet": "变更记录",
+    "sheet_id": "KhG1jK",
+    "region": "第 1–4 行",
+    "lesson": "日期、内容、原因、出处",
+    "kind": "browser_screenshot",
+    "revision": 328,
+    "date": "2026-12-01",
+    "sha256": "4b8f2137b019188dbfa089c119ddeb919de3c057aac511477d1698e65b36e1ca"
+  }
+]

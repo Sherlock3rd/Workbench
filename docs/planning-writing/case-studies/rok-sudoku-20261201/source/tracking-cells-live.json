@@ -1,0 +1,5136 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "approx_char_count": 60581,
+    "has_more": false,
+    "ranges": [
+      {
+        "actual_range": "C27:T38",
+        "cells": [
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#DCE5EF",
+                "font_color": "#294166",
+                "font_family": "Arial",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "记录项"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#DCE5EF",
+                "font_color": "#294166",
+                "font_family": "Arial",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#DCE5EF",
+                "font_color": "#294166",
+                "font_family": "Arial",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "字段名（拟定）"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#DCE5EF",
+                "font_color": "#294166",
+                "font_family": "Arial",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#DCE5EF",
+                "font_color": "#294166",
+                "font_family": "Arial",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "字段类型"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#DCE5EF",
+                "font_color": "#294166",
+                "font_family": "Arial",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "填写口径"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#DCE5EF",
+                "font_color": "#294166",
+                "font_family": "Arial",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#DCE5EF",
+                "font_color": "#294166",
+                "font_family": "Arial",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#DCE5EF",
+                "font_color": "#294166",
+                "font_family": "Arial",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#DCE5EF",
+                "font_color": "#294166",
+                "font_family": "Arial",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "background_color": "#DCE5EF",
+                "font_color": "#294166",
+                "font_family": "Arial",
+                "font_size": 10,
+                "font_weight": "bold",
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "活动实例 ID"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "event_instance_id"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "string"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "本期实际开启实例的唯一标识。与活动实例和开放时间窗映射，用于跨日、并行实例及补打归期。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "棋盘尝试 ID"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "attempt_id"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "string"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "每次新棋盘生成，开局和终局共用。随通关提交传给服务端，断线恢复及同次结算重传不变。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "关卡 ID"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "level_id"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "string"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "关卡配置中的稳定 ID。与本期配置共同定位到实际题面。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "关卡序号"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "stage_no"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "string"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "教学记 0。正式关记活动题组内的关序 1–20。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "记录阶段"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "phase"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "string"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "- 开局：本次棋盘第一次可操作。\n- 终局：本次棋盘已结束。按实际终局或服务端确认的通关记录。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "终局结果"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "attempt_result"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "string"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "- 通关｜服务端确认教学完成或正式首通。\n- 失败｜局内心数耗尽。\n- 主动退出｜玩家确认离开，且未提交结果。\n- 截止中断｜未提交即到期，或首次提交在截止时及之后被拒。\n- 结果拒绝｜服务端终止该尝试。若另一局已先首通，记录该原因。\n- 开局留空。同一局已确认结果的重传沿用原记录。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "本局有效用时"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "active_seconds"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "string"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "终局记本局棋盘可操作的累计秒数。含思考和操作，扣除已知挂起、断线不可操作和结算等待。开局留空，缺失单列。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "本局提示次数"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "hint_count"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "string"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "终局记实际成功展示推理并消耗的提示次数。无可用推理、重复展示及单纯点击不增加。未用记 0，未获取留空。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "服务端收结果时间"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "submit_received_at"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "string"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "记服务端用于截止判定的首次收件时间，保留原判定精度。无结果提交留空，重传沿用原值。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "首通发奖结果"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "reward_result"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "string"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "- 已发｜按实际入账记奖励类型、ID 和数量。\n- 部分已发或待确认｜按项记实发及待确认状态，关联原结算。\n- 最终未发｜服务端确认未入账且发奖流程已终止。\n- 无应发｜教学及未正式首通。开局留空。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            }
+          ],
+          [
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "首通发奖关联键"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "reward_trace_key"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "string"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              },
+              "value": "- 仅正式首通填写原结算的稳定标识，重传沿用原值。\n- 发奖透传同一标识至既有入账流水的 evt_src。"
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "border_styles": {
+                "bottom": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "left": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "right": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                },
+                "top": {
+                  "color": "#AAB4C0",
+                  "style": "solid",
+                  "weight": "thin"
+                }
+              },
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle",
+                "word_wrap": "auto-wrap"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            },
+            {
+              "cell_styles": {
+                "font_color": "#22262C",
+                "font_family": "Arial",
+                "font_size": 10,
+                "horizontal_alignment": "left",
+                "vertical_alignment": "middle"
+              }
+            }
+          ]
+        ],
+        "col_indices": [
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T"
+        ],
+        "range": "C27:T38",
+        "row_indices": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "truncated": false
+      }
+    ],
+    "returned_cell_count": 216,
+    "revision": 328,
+    "warning_message": "处理 ranges[n].cells 之前，必须先查看顶层 has_more，以及每个 range 的 actual_range / row_indices / col_indices。定位真实行号时用 row_indices[i]，定位真实列字母时用 col_indices[j]，不要按二维数组下标自己数行列；skip_hidden=true、skip_filter=true 或结果被截断时，这样会错位。"
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.79",
+      "latest": "1.0.100",
+      "message": "lark-cli 1.0.100 available, current 1.0.79, run: lark-cli update"
+    }
+  }
+}

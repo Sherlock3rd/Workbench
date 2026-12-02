@@ -1,0 +1,146 @@
+[
+  {
+    "id": "01-overview-goals",
+    "sheetName": "总览",
+    "range": "A1:T20",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/01-overview-goals.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "02-overview-scope",
+    "sheetName": "总览",
+    "range": "B22:T50",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/02-overview-scope.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "03-meta-rules",
+    "sheetName": "局外活动",
+    "range": "B14:T27",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/03-meta-rules.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "04-meta-ui",
+    "sheetName": "局外活动",
+    "range": "B28:T45",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/04-meta-ui.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "05-meta-states",
+    "sheetName": "局外活动",
+    "range": "B74:T111",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/05-meta-states.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "06-meta-settlement",
+    "sheetName": "局外活动",
+    "range": "B113:T165",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/06-meta-settlement.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "07-core-input",
+    "sheetName": "局内玩法",
+    "range": "B49:T80",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/07-core-input.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "08-core-hint",
+    "sheetName": "局内玩法",
+    "range": "B82:T113",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/08-core-hint.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "09-core-result",
+    "sheetName": "局内玩法",
+    "range": "B137:T188",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/09-core-result.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "10-level-matrix",
+    "sheetName": "关卡设计",
+    "range": "C34:T61",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/10-level-matrix.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "11-level-acceptance",
+    "sheetName": "关卡设计",
+    "range": "C64:T104",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/11-level-acceptance.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "12-config-map",
+    "sheetName": "配置说明",
+    "range": "C5:Z29",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/12-config-map.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "13-art-handoff",
+    "sheetName": "美术需求",
+    "range": "B13:T39",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/13-art-handoff.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "14-art-states",
+    "sheetName": "美术需求",
+    "range": "B84:T113",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/14-art-states.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "15-tracking-purpose",
+    "sheetName": "数据打点需求",
+    "range": "B1:T25",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/15-tracking-purpose.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "16-tracking-fields",
+    "sheetName": "数据打点需求",
+    "range": "B27:T38",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/16-tracking-fields.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "17-tracking-join",
+    "sheetName": "数据打点需求",
+    "range": "B40:T51",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/17-tracking-join.png",
+    "status": "diagnostic_only_not_source_evidence"
+  },
+  {
+    "id": "18-changelog",
+    "sheetName": "变更记录",
+    "range": "B1:T4",
+    "kind": "xlsx_export_render_rejected",
+    "path": "source/render-diagnostics/18-changelog.png",
+    "status": "diagnostic_only_not_source_evidence"
+  }
+]

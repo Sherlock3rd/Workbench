@@ -8,6 +8,7 @@
 
 | 模块 | 入口 | 用途 |
 | --- | --- | --- |
+| 策划写作规范总览 | [spec/planning-writing/README.md](spec/planning-writing/README.md) | 九阶段全流程、详案写作步骤、格式布局、数据打点推导、CP 参考及调用关系；含 ROK 数独全案学习与本地截图图册，支持单阶段执行。 |
 | 飞书 Agent 部署规范 | `spec/feishu-cli-deployment-and-doc-ops-spec.md` | 记录 Windows 下安装 `@larksuite/cli`、安装 lark skills、初始化配置、用户授权、创建云文档和排查权限问题的完整流程。 |
 | 飞书文档写入规范 | `spec/feishu-document-writing-special-flow-spec.md` | 约束所有写回飞书文档和表格的流程，重点解决接口成功但页面缺文本、错位、行高错误、颜色错误等问题。 |
 | 本地 Agent 规则规范 | `spec/rules-bootstrap-spec.md` | 在新项目中快速建立“规则、会话、错题、复用”的 Agent 执行体系。 |

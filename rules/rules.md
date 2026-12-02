@@ -44,5 +44,9 @@
 - 公司仓库访问依赖公司 GitLab 登录；未完成授权时仅保留远端登记，不尝试绕过认证或改用其他账号。
 
 ## 当前生效说明
+
+- 策划写作相关规范统一从 [spec/planning-writing/README.md](../spec/planning-writing/README.md) 进入；新全流程 spec 当前为讨论稿，不覆盖既有已确认设计或专项 Skill 规范。
+- 该入口已包含详案写作步骤、格式布局和数据打点推导规范及真实案例图册；样表样式按目标项目选择，案例参数和配色不自动成为跨项目默认。
+- 飞书写入规范正文已迁入 `spec/planning-writing/feishu-document-writing-special-flow-spec.md`；原路径保留跳转，执行时必须读取实际正文。
 - 本文件自创建起立即生效。
 - 后续若基础通用规则调整，以 `spec/rules-bootstrap-spec.md` 最新版本为准，并回写本文件及相关会话文档。

@@ -260,3 +260,46 @@
 - 依项目规则“任何向远端上传 Skill 的动作……均须在执行前向用户明确确认目标：个人或公司”，等待目标选择后提交、推送并核验远端。当前尚未上传。
 
 - 用户已明确确认本次上传到个人 GitHub（origin）；已 fetch 核对 main 仅领先远端 2 个既有提交、无远端新增提交。本次文本凭据特征扫描未发现匹配，无单文件达到 100 MiB；按现有 .gitignore 批量归档，随后推送 origin/main 并核对提交哈希。
+
+## 2026-11-26｜Dobe 帮派树音频需求草稿
+- 按 planning-audio-requirements 读取线上 revision 3957 的详细方案、文案需求与战斗关卡需求，并读取详细方案关键图片，覆盖 11 月 25 日英雄等级上限新增说明。
+- 草稿保存：session/requirements/20261126-dobe-clubtree-audio.md；包含 3 个音乐评估项、8 个音效功能块、3 类待补台词的配音范围及对应原图。
+- 未写回飞书、未登记 Base。叙事文件、首次收服 FTE 台词及最终动画时间轴仍待补齐。
+
+
+- 2026-11-26 用户确认输出后，新增原表音频需求页签 EYyHA7，共 253 行、17 处浮动图片；全文回读与导出值、合并、大标题 36 号、深灰底白字、全部行高及图片数量校验通过。URL：https://t6bdpf8yjg.feishu.cn/sheets/XDBMs2LLnhcjB1tTWZ5c570fnbd?sheet=EYyHA7。未登记需求 Base；台词等待确认内容保留。
+- 本次 CLI 行高导出值约为输入值 × 0.595238，按实测补偿后导出复核通过；rows-resize 每批最多 100 个映射项，已分批处理。
+
+
+## 2026-11-26｜Dobe 章节体音频需求
+- 读取原表 revision 1215 的详细方案、叙事需求和用户指定任务页，并读取详细方案关键图片。叙事页明确旧任务文本不采用；未发现明确发声台词，不生成空配音表。
+- 沿用用户已确认的生成写回流程，新增音频需求页签 8srQFR，共 170 行，1 个音乐评估项、7 个音效功能块、10 处配图。全文回读及导出内容、合并、标题字号、分区颜色、全部行高与图片数量通过。
+- 链接：https://t6bdpf8yjg.feishu.cn/sheets/YBqHsTYOGhEpLRtnE9DcgzZwnPg?sheet=8srQFR。未修改原方案与配置，未登记 Base。
+- 文稿及校验：session/requirements/20261126-dobe-chapter-audio.md、20261126-dobe-chapter-audio-verify.json。
+
+
+## 2026-11-26｜Dobe 城内随机事件音频需求
+- 读取线上 revision 1161 的详细方案、事件汇总及用户指定叙事页，并查看功能图与叙事参考图。交付切图仅取详细方案；竞品／占位文本不作为正式台词。
+- 新增音频需求页签 MHipQl，共 175 行，2 个音乐评估项、6 个音效功能块、4 类配音待补范围及 10 处配图。模拟小人加入按原方案作为预留，不列当前制作。
+- 全文回读及导出内容、合并、36 号标题、分区字色、全部行高及图片数量校验通过。事件 ID 重复、选项差异、台词与投放范围列为待确认；未改原表配置，未登记 Base。
+- 链接：https://t6bdpf8yjg.feishu.cn/sheets/FkbdsLApWhdcyatvxWfczWzanPf?sheet=MHipQl；文稿及核验记录位于 session/requirements/20261126-dobe-event-audio.md 与 20261126-dobe-event-audio-verify.json。
+
+
+## 2026-12-01｜策划写作全流程 spec 与统一目录
+- 完整读取最新 spec/rules-bootstrap-spec.md、rules/rules.md，检索相关 mistakes；现有规则体系保留，完成本次规范同步核对。
+- 新建 spec/planning-writing/README.md 作为调用关系总览；全流程 spec 按用户九阶段编写，包含独立执行、确认节点、产物衔接与全案变更留痕，当前为 v0.1 讨论稿。
+- Dobe 三份写作相关 spec 以原样参考快照集中在 references/，保留原项目权威源及项目约束边界。飞书写入规范正文迁入新目录，旧路径保留跳转，更新根 README 与规则入口。
+- 需求记录：session/requirements/planning-writing-workflow.md。未修改已有 Skill、业务设计或线上文档，未提交或推送。
+
+## 2026-12-01｜学习 ROK 数独全案并完善写作规范
+- 按用户指定飞书工作簿只读学习全部 9 页签，开始/结束 revision 均为 328。已完整获取 CSV/XLSX、31 个图片对象（19 张不重复）和 13 张原页面截图，保存到 docs/planning-writing/case-studies/rok-sudoku-20261201/。
+- 全流程 spec 升级 v0.2，增加 detailed-design-writing-spec.md、planning-document-layout-spec.md、planning-analytics-requirements-spec.md，并更新调用总览与样式适用边界。案例研究区分样本事实、通用方法、待完善事项和未核验实现。
+- 图册含 44 个图片条目，保留页签/锚点/来源/哈希；导出渲染失真预览移入诊断目录，正式布局证据取真实浏览器截图。
+- 未修改线上源文档、业务设计或现有 Skill，未提交/推送。详见 session/requirements/planning-writing-workflow.md。
+
+- 本轮收尾校验：63 处本地 Markdown 链接无失效；图册 44 个图片引用均存在；9 页签全范围读取无截断；31 个图片对象共 19 张唯一原图。18 张失真导出渲染已隔离为诊断材料，正式证据为 13 张原页面截图。校验记录：`docs/planning-writing/case-studies/rok-sudoku-20261201/source/local-validation.json`。
+
+## 2026-12-02｜本地变更批量同步个人 GitHub
+- 检查当前 142 个变更文件，共 34.62 MiB；内容为策划写作规范、ROK 数独案例图册、三套 Dobe 音频需求核验记录与配图，以及规则、错题和会话记录更新。
+- 已 fetch 核对本地 `main` 与 `origin/main` 无分叉；本轮没有新增或修改 `.cursor/skills`，沿用用户已授权的个人 GitHub `origin` 作为云端目标。
+- 常见凭据特征扫描无匹配；最大单文件约 5.4 MiB。JSON 22 份解析通过，案例 Python 脚本语法检查通过；旧飞书规范路径保留迁移入口。
